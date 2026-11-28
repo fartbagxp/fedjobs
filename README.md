@@ -176,7 +176,7 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
-| Total unique job postings tracked | **20,037** |
+| Total unique job postings tracked | **20,084** |
 | Currently active positions        | **1,096**  |
 
 ### Active Positions by Job Series
@@ -200,7 +200,7 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 | Internal Revenue Service                 | 24              |
 | Social Security Administration           | 23              |
 | U.S. Army Cyber Command                  | 22              |
-| U.S. Mint                                | 17              |
 | Centers for Medicare & Medicaid Services | 17              |
+| U.S. Mint                                | 17              |
 
 <!-- STATS_END -->
