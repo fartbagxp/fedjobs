@@ -172,35 +172,35 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 ## Data Stats
 
-> Last updated: **2026-11-30**
+> Last updated: **2026-12-01**
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
 | Total unique job postings tracked | **20,117** |
-| Currently active positions        | **1,112**  |
+| Currently active positions        | **1,092**  |
 
 ### Active Positions by Job Series
 
 | Series | Name                        | Active Postings |
 | ------ | --------------------------- | --------------- |
-| 0854   | Computer Engineering (0854) | 28              |
-| 1550   | Computer Science (1550)     | 29              |
-| 1560   | Data Science (1560)         | 18              |
+| 0854   | Computer Engineering (0854) | 27              |
+| 1550   | Computer Science (1550)     | 26              |
+| 1560   | Data Science (1560)         | 13              |
 | 2210   | IT Management (2210)        | 250             |
 
 ### Top Agencies (Active Postings)
 
 | Agency                                   | Active Postings |
 | ---------------------------------------- | --------------- |
-| Veterans Health Administration           | 249             |
-| Indian Health Service                    | 193             |
-| Federal Aviation Administration          | 140             |
-| Department of State Headquarters         | 45              |
-| Internal Revenue Service                 | 27              |
-| Air National Guard Units                 | 23              |
-| Social Security Administration           | 23              |
-| U.S. Army Cyber Command                  | 22              |
-| Centers for Medicare & Medicaid Services | 19              |
-| U.S. Mint                                | 17              |
+| Veterans Health Administration           | 248             |
+| Indian Health Service                    | 198             |
+| Federal Aviation Administration          | 123             |
+| Department of State Headquarters         | 43              |
+| Internal Revenue Service                 | 37              |
+| Air National Guard Units                 | 27              |
+| U.S. Army Cyber Command                  | 24              |
+| Centers for Medicare & Medicaid Services | 21              |
+| Social Security Administration           | 20              |
+| U.S. Mint                                | 18              |
 
 <!-- STATS_END -->
