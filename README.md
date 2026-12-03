@@ -172,19 +172,19 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 ## Data Stats
 
-> Last updated: **2026-12-01**
+> Last updated: **2026-12-03**
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
 | Total unique job postings tracked | **20,252** |
-| Currently active positions        | **1,092**  |
+| Currently active positions        | **1,106**  |
 
 ### Active Positions by Job Series
 
 | Series | Name                        | Active Postings |
 | ------ | --------------------------- | --------------- |
-| 0854   | Computer Engineering (0854) | 27              |
-| 1550   | Computer Science (1550)     | 26              |
+| 0854   | Computer Engineering (0854) | 28              |
+| 1550   | Computer Science (1550)     | 29              |
 | 1560   | Data Science (1560)         | 13              |
 | 2210   | IT Management (2210)        | 250             |
 
@@ -192,14 +192,14 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 | Agency                                   | Active Postings |
 | ---------------------------------------- | --------------- |
-| Veterans Health Administration           | 248             |
-| Indian Health Service                    | 198             |
-| Federal Aviation Administration          | 123             |
-| Department of State Headquarters         | 43              |
-| Internal Revenue Service                 | 37              |
-| Air National Guard Units                 | 27              |
-| U.S. Army Cyber Command                  | 24              |
-| Centers for Medicare & Medicaid Services | 21              |
+| Veterans Health Administration           | 246             |
+| Indian Health Service                    | 199             |
+| Federal Aviation Administration          | 119             |
+| Department of State Headquarters         | 46              |
+| Internal Revenue Service                 | 45              |
+| Air National Guard Units                 | 23              |
+| U.S. Army Cyber Command                  | 21              |
+| Centers for Medicare & Medicaid Services | 20              |
 | Social Security Administration           | 20              |
 | U.S. Mint                                | 18              |
 
