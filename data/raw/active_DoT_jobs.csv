@@ -1,16 +1,22 @@
 Position Title,Agency,Location,Grade,Salary Min,Salary Max,Job Code,Opening Date,Closing Date,Job URL
 Administrative Officer,Federal Aviation Administration,"College Park, Georgia",FV,53528,82976,0341,2026-11-21,2026-12-11,https://www.usajobs.gov:443/job/893749600
 Administrative Officer,Federal Aviation Administration,"Herndon, Virginia",FV,62724,133515,0341,2026-11-23,2026-12-07,https://www.usajobs.gov:443/job/893575400
+Administrative Officer,Federal Aviation Administration,"Merrimack, New Hampshire",FV,53528,82976,0341,2026-12-03,2026-12-14,https://www.usajobs.gov:443/job/894872500
 Administrative Officer,Federal Aviation Administration,"Washington, District of Columbia",FV,64308,99683,0341,2026-11-25,2026-12-04,https://www.usajobs.gov:443/job/894060900
+Aerospace Engineer (COS Program Manager),Federal Aviation Administration,"Anchorage, Alaska",FV,95489,148037,0861,2026-12-03,2026-12-16,https://www.usajobs.gov:443/job/895034700
+Aerospace Engineer (COS Program Manager),Federal Aviation Administration,"Anchorage, Alaska",FV,95489,148037,0861,2026-12-03,2026-12-16,https://www.usajobs.gov:443/job/895034900
 Aerospace Engineer (Direct Hire),Federal Aviation Administration,"Los Angeles County, California",FV,77351,148073,0861,2026-11-05,2026-12-04,https://www.usajobs.gov:443/job/891677400
 Aerospace Engineer (Direct Hire),Federal Aviation Administration,"Los Angeles County, California",FV,53528,99683,0861,2026-11-05,2026-12-04,https://www.usajobs.gov:443/job/891678600
+Air Traffic Control Specialist ,Federal Aviation Administration,"Dillingham, Alaska",AT,91266,130131,2152,2026-12-03,2026-12-23,https://www.usajobs.gov:443/job/894856900
 Air Traffic Control Specialist (Direct Hire Enhanced CTI Program/E-CTI),Federal Aviation Administration,"Saint Thomas, Virgin Islands",AT,47026,177543,2152,2026-10-06,2027-10-05,https://www.usajobs.gov:443/job/887604600
+Air Traffic Control Specialist (UAS Security Specialist - Security Coordinator),Federal Aviation Administration,"Warrenton, Virginia",FV,127898,198281,2152,2026-12-03,2026-12-11,https://www.usajobs.gov:443/job/894659100
 "Air Traffic Control Specialist, Staff Support Specialist (AT-2152-KI)",Federal Aviation Administration,"Las Vegas, Nevada",AT,149758,202177,2152,2026-11-19,2026-12-09,https://www.usajobs.gov:443/job/893412200
 Airport Certification and Safety Inspector,Federal Aviation Administration,"Fort Worth, Texas",FV,68120,152563,1801,2026-11-13,2026-12-03,https://www.usajobs.gov:443/job/892224900
 Airway Transportation System Specialist ,Federal Aviation Administration,"Casper, Wyoming",FV,90547,140335,2101,2026-11-21,2026-12-14,https://www.usajobs.gov:443/job/893870200
 Airway Transportation System Specialist  (Coordinator),Federal Aviation Administration,"Boise, Idaho",FV,77351,119883,2101,2026-11-18,2026-12-08,https://www.usajobs.gov:443/job/893171100
 Airway Transportation System Specialist  (Coordinator),Federal Aviation Administration,"Richland, Washington",FV,90547,140335,2101,2026-11-16,2026-12-07,https://www.usajobs.gov:443/job/892742100
 Airway Transportation System Specialist (Coordinator),Federal Aviation Administration,"Juneau, Alaska",FV,102382,158677,2101,2026-11-06,2026-12-07,https://www.usajobs.gov:443/job/891749400
+Airway Transportation Systems Specialist,Federal Aviation Administration,"Hampton, Georgia",FV,77351,119883,2101,2026-12-03,2026-12-23,https://www.usajobs.gov:443/job/894850600
 Airway Transportation Systems Specialist,Federal Aviation Administration,"Longmont, Colorado",FV,124632,193218,2101,2026-11-14,2026-12-04,https://www.usajobs.gov:443/job/892922600
 Airway Transportation Systems Specialist,Federal Aviation Administration,"Salt Lake City, Utah",FV,90547,140335,2101,2026-11-19,2026-12-09,https://www.usajobs.gov:443/job/893491600
 Airway Transportation Systems Specialist  (SOC NAS),Federal Aviation Administration,"Albuquerque, New Mexico",FV,91529,141858,2101,2026-11-06,2027-01-05,https://www.usajobs.gov:443/job/891900400
@@ -22,7 +28,7 @@ Airway Transportation Systems Specialist (System Specialist),Federal Aviation Ad
 Airway Transportation Systems Specialist (TSOG/RADAR),Federal Aviation Administration,"Orlando, Florida",FV,89650,138946,2101,2026-11-13,2026-12-03,https://www.usajobs.gov:443/job/892632000
 Airway Transportation Systems Specialist NAV COMM TID (TSOG),Federal Aviation Administration,"Auburn, Washington",FV,77351,119883,2101,2026-11-17,2026-12-08,https://www.usajobs.gov:443/job/892979200
 Airway Transportation Systems Specialist RADAR/NAV TID,Federal Aviation Administration,"Longmont, Colorado",FV,77351,119883,2101,2026-11-18,2026-12-09,https://www.usajobs.gov:443/job/893198700
-Assistant Administrator for Human Resource Management,Federal Aviation Administration,"Washington, District of Columbia",EV,217385,228000,0201,2026-11-23,2026-12-07,https://www.usajobs.gov:443/job/893719400
+Assistant Administrator for Human Resource Management,Federal Aviation Administration,"Washington, District of Columbia",EV,217385,228000,0201,2026-11-23,2026-12-14,https://www.usajobs.gov:443/job/893719400
 Associate Administrator for Commercial Space Transportation,Federal Aviation Administration,"Washington, District of Columbia",EV,217385,228000,0340,2026-11-05,2026-12-04,https://www.usajobs.gov:443/job/891713000
 Aviation Safety Assistant  (Office Automation),Federal Aviation Administration,"Scottsdale, Arizona",FG,47500,68620,0303,2026-11-21,2026-12-11,https://www.usajobs.gov:443/job/893778400
 Aviation Safety Assistant  (Office Automation),Federal Aviation Administration,"Tutuila Island, American Samoa",FG,38791,56039,0303,2026-11-13,2026-12-03,https://www.usajobs.gov:443/job/892604300
@@ -40,13 +46,12 @@ Aviation Safety Inspector (Air Carrier Flight Oversight - APOI),Federal Aviation
 Aviation Safety Inspector (Flight Oversight),Federal Aviation Administration,"San Juan, Puerto Rico",FG,125776,197200,1825,2026-11-20,2026-12-10,https://www.usajobs.gov:443/job/893671200
 "Aviation Safety Inspector (Flight Oversight), Aircrew Program Manager (APM)",Federal Aviation Administration,"Anchorage, Alaska",FG,90925,118204,1825,2026-11-18,2026-12-08,https://www.usajobs.gov:443/job/893206200
 Aviation Safety Inspector (GA Flight Oversight),Federal Aviation Administration,"Tutuila Island, American Samoa",FG,107446,139684,1825,2026-12-01,2026-12-21,https://www.usajobs.gov:443/job/894386700
-Aviation Safety Inspector (General Aviation - Operations),Federal Aviation Administration,"Orlando, Florida",FG,90925,118204,1825,2026-10-30,2026-12-03,https://www.usajobs.gov:443/job/890969900
+Aviation Safety Inspector (General Aviation - Operations),Federal Aviation Administration,"Orlando, Florida",FG,90925,118204,1825,2026-10-30,2026-12-17,https://www.usajobs.gov:443/job/890969900
 Aviation Safety Inspector (General Aviation - Operations),Federal Aviation Administration,"Watkins, Colorado",FG,118675,154280,1825,2026-11-24,2026-12-14,https://www.usajobs.gov:443/job/894030100
-Aviation Safety Inspector (General Aviation Operations),Federal Aviation Administration,"Orlando, Florida",FG,107446,139684,1825,2026-10-30,2026-12-03,https://www.usajobs.gov:443/job/890969700
+Aviation Safety Inspector (General Aviation Operations),Federal Aviation Administration,"Orlando, Florida",FG,107446,139684,1825,2026-10-30,2026-12-17,https://www.usajobs.gov:443/job/890969700
 Aviation Safety Inspector (Maintenance) FAASTeam Program Manager,Federal Aviation Administration,"South Portland, Maine",FG,142452,185193,1825,2026-11-16,2026-12-07,https://www.usajobs.gov:443/job/892611400
 "Aviation Safety Inspector (OPS), FAASTeam Program Manager, Greater Chicago FSDO, GLSD07",Federal Aviation Administration,"Des Plaines, Illinois",FG,140604,182790,1825,2026-11-19,2026-12-30,https://www.usajobs.gov:443/job/893495300
 "Aviation Safety Inspector (OPS), FAASTeam Program Manager, Kansas City FSDO, CESD63-1",Federal Aviation Administration,"Kansas City, Missouri",FG,127829,166182,1825,2026-11-19,2026-12-09,https://www.usajobs.gov:443/job/893495700
-"Aviation Safety Inspector (Operations), Aircrew Program Manager (APM) - Flight Program",Federal Aviation Administration,"Watkins, Colorado",FG,106382,138296,1825,2026-11-11,2026-12-02,https://www.usajobs.gov:443/job/892349000
 "Aviation Safety Inspector (Operations), Greater Chicago FSDO, GLSD07",Federal Aviation Administration,"Des Plaines, Illinois",FG,140604,182790,1825,2026-11-19,2026-12-30,https://www.usajobs.gov:443/job/893494900
 "Aviation Safety Inspector (Operations), POI, Greater Chicago FSDO, GLSD07",Federal Aviation Administration,"Des Plaines, Illinois",FG,118984,154682,1825,2026-11-19,2026-12-30,https://www.usajobs.gov:443/job/893493700
 "Aviation Safety Inspector - Air Carrier Maintenance (APPM, B - 757)",Federal Aviation Administration,"Memphis, Tennessee",FG,90925,118204,1825,2026-11-25,2026-12-15,https://www.usajobs.gov:443/job/894142500
@@ -60,17 +65,22 @@ Aviation Safety Technician,Federal Aviation Administration,"Watkins, Colorado",F
 Civil Engineer,Federal Aviation Administration,"Helena, Montana",FV,62660,140335,0810,2026-11-21,2026-12-11,https://www.usajobs.gov:443/job/893865000
 Civil Engineer,Federal Aviation Administration,"Helena, Montana",FV,62660,140335,0810,2026-11-21,2026-12-11,https://www.usajobs.gov:443/job/893865800
 Computer Scientist,Federal Aviation Administration,"Atlantic City, New Jersey",FV,77351,119883,1550,2026-11-23,2026-12-07,https://www.usajobs.gov:443/job/893859300
+Computer Scientist ,Federal Aviation Administration,"Atlantic City, New Jersey",FV,99775,154637,1550,2026-12-03,2026-12-16,https://www.usajobs.gov:443/job/894929700
 Electronics Engineer,Federal Aviation Administration,"Anchorage, Alaska",FV,77351,119883,0855,2026-11-11,2026-12-15,https://www.usajobs.gov:443/job/892437600
 Electronics Engineer,Federal Aviation Administration,"El Segundo, California",FV,95489,148037,0855,2026-11-21,2026-12-14,https://www.usajobs.gov:443/job/893767200
+Electronics Engineer,Federal Aviation Administration,"Tutuila Island, American Samoa",FV,64308,119883,0855,2026-12-03,2026-12-23,https://www.usajobs.gov:443/job/894867400
+Electronics Technician,Federal Aviation Administration,"Tutuila Island, American Samoa",FV,53528,99683,0856,2026-12-03,2026-12-23,https://www.usajobs.gov:443/job/894868500
 Electronics Technician ,Federal Aviation Administration,"Independence, Missouri",FV,92024,142625,0856,2026-11-23,2026-12-14,https://www.usajobs.gov:443/job/893890200
 General Engineer (Lead),Federal Aviation Administration,"El Segundo, California",FV,130314,202026,0801,2026-11-19,2026-12-07,https://www.usajobs.gov:443/job/893494200
-IT Specialist (Data Management),Federal Aviation Administration,"Oklahoma City, Oklahoma",FV,75279,116689,2210,2026-11-23,2026-12-02,https://www.usajobs.gov:443/job/893814000
 IT Specialist (Data Management),Federal Aviation Administration,"Oklahoma City, Oklahoma",FV,75279,116689,2210,2026-11-23,2026-12-07,https://www.usajobs.gov:443/job/893815100
 IT Specialist (Security),Federal Aviation Administration,"Warrenton, Virginia",FV,127898,198281,2210,2026-11-21,2026-12-11,https://www.usajobs.gov:443/job/893771200
+IT Specialist (Systems Analysis),Federal Aviation Administration,"San Diego, California",FV,95489,148037,2210,2026-12-03,2026-12-23,https://www.usajobs.gov:443/job/894849100
+Logistics Management Specialist,Federal Aviation Administration,"Belgium, Belgium",FV,53528,82976,0346,2026-12-03,2026-12-23,https://www.usajobs.gov:443/job/894965100
 Management and Program Analyst,Federal Aviation Administration,"Anchorage, Alaska",FV,77351,119883,0343,2026-11-12,2026-12-03,https://www.usajobs.gov:443/job/892437100
 Management and Program Analyst,Federal Aviation Administration,"Oklahoma City, Oklahoma",FV,90547,140335,0343,2026-11-23,2026-12-07,https://www.usajobs.gov:443/job/893843400
 Management and Program Assistant,Federal Aviation Administration,"Bedford, Massachusetts",FV,62087,93135,0344,2026-11-17,2026-12-07,https://www.usajobs.gov:443/job/893041700
 Management and Program Assistant,Federal Aviation Administration,"Burlington, Vermont",FV,55938,83911,0344,2026-11-17,2026-12-07,https://www.usajobs.gov:443/job/893040300
+Management and Program Assistant,Federal Aviation Administration,"Denver, Colorado",FV,34205,70248,0344,2026-12-03,2026-12-23,https://www.usajobs.gov:443/job/895026900
 Management and Program Assistant,Federal Aviation Administration,"El Segundo, California",FV,41752,70248,0344,2026-11-25,2026-12-15,https://www.usajobs.gov:443/job/894082300
 Management and Program Assistant,Federal Aviation Administration,"Merrimack, New Hampshire",FV,62087,93135,0344,2026-11-17,2026-12-07,https://www.usajobs.gov:443/job/893043800
 Management and Program Assistant,Federal Aviation Administration,"Miramar, Florida",FV,58383,87578,0344,2026-11-14,2026-12-04,https://www.usajobs.gov:443/job/892924800
@@ -82,6 +92,8 @@ Management and Program Assistant,Federal Aviation Administration,"West Columbia,
 ",Federal Aviation Administration,"Olathe, Kansas",FV,46830,70248,0344,2026-11-21,2026-12-11,https://www.usajobs.gov:443/job/893712000
 Management and Program Assistant (Flight Standards Service),Federal Aviation Administration,"Orlando, Florida",FV,41752,70248,0344,2026-12-02,2026-12-22,https://www.usajobs.gov:443/job/894650600
 "PUBLIC NOTICE - Airway Transportation Systems Specialist (G Band; ENV, RAD, NAV, AUT, COM and F Band: ENTRY)",Federal Aviation Administration,"Belgium, Belgium",FV,69552,82976,2101,2026-11-10,2027-01-08,https://www.usajobs.gov:443/job/892234300
+Program Manager,Federal Aviation Administration,"Herndon, Virginia",FV,86134,160571,0340,2026-12-03,2026-12-23,https://www.usajobs.gov:443/job/895032100
+Program Manager,Federal Aviation Administration,"Herndon, Virginia",FV,86134,160571,0340,2026-12-03,2026-12-23,https://www.usajobs.gov:443/job/895032400
 Program Manager,Federal Aviation Administration,"Washington, District of Columbia",FV,150392,228000,0340,2026-12-02,2026-12-11,https://www.usajobs.gov:443/job/894737300
 Public Notice for Aerospace Engineer (Direct Hire),Federal Aviation Administration,"Belgium, Belgium",FG,34454,162672,0861,2025-12-12,2026-12-11,https://www.usajobs.gov:443/job/852272900
 Public Notice for Aerospace Engineer (Direct Hire),Federal Aviation Administration,"Belgium, Belgium",FV,52998,172257,0861,2025-12-12,2026-12-11,https://www.usajobs.gov:443/job/852274600
@@ -105,7 +117,9 @@ Public Notice for Safety Engineer (Direct Hire),Federal Aviation Administration,
 Safety and Occupational Health Specialist,Federal Aviation Administration,"Windsor Locks, Connecticut",FV,96433,149458,0018,2026-11-17,2026-12-07,https://www.usajobs.gov:443/job/892955700
 Safety and Occupational Health Specialist (Occupational Safety & Health Specialist OSHS),Federal Aviation Administration,"Fort Worth, Texas",FV,81838,126857,0018,2026-11-21,2026-12-14,https://www.usajobs.gov:443/job/893717600
 Supervisory Aerospace Engineer,Federal Aviation Administration,"Cape Canaveral AFS, Florida",FV,132415,205175,0861,2026-11-24,2026-12-03,https://www.usajobs.gov:443/job/894033800
+Supervisory Air Traffic Control Specialist  (Operations Supervisor),Federal Aviation Administration,"Fairbanks, Alaska",FV,102382,158677,2152,2026-12-03,2026-12-14,https://www.usajobs.gov:443/job/894856200
 Supervisory Air Traffic Control Specialist (Air Traffic Manager - MSS-4),Federal Aviation Administration,"Kahului, Hawaii",AT,113257,141569,2152,2026-12-02,2026-12-11,https://www.usajobs.gov:443/job/894819800
+"Supervisory Air Traffic Control Specialist (Air Traffic Manager, ATM )",Federal Aviation Administration,"Philadelphia, Pennsylvania",AT,204980,228000,2152,2026-12-03,2026-12-14,https://www.usajobs.gov:443/job/895037100
 "Supervisory Air Traffic Control Specialist (Operations Supervisor), (MSS-2,) (Level 12)",Federal Aviation Administration,"Ronkonkoma, New York",AT,200948,228000,2152,2026-10-28,2027-10-27,https://www.usajobs.gov:443/job/890472800
 "Supervisory Air Traffic Control Specialist, Operations Supervisor",Federal Aviation Administration,"Nantucket, Massachusetts",AT,101923,132501,2152,2026-04-02,2026-12-31,https://www.usajobs.gov:443/job/863546500
 Supervisory Airway Transportation System Specialist,Federal Aviation Administration,"Longmont, Colorado",FV,124632,193218,2101,2026-11-25,2026-12-08,https://www.usajobs.gov:443/job/894229400
@@ -115,9 +129,9 @@ Supervisory Aviation Safety Inspector (Front Line Manager),Federal Aviation Admi
 Supervisory Aviation Safety Inspector (Office Manager),Federal Aviation Administration,"Irving, Texas",FV,112283,173980,1825,2026-12-02,2026-12-11,https://www.usajobs.gov:443/job/894696500
 Supervisory Aviation Safety Inspector (Supervisory Principal Avionics Inspector),Federal Aviation Administration,"Des Moines, Washington",FV,95489,148037,1825,2026-11-21,2026-12-11,https://www.usajobs.gov:443/job/893767000
 Supervisory Aviation Safety Inspector (Supervisory Principal Maintenance Inspector),Federal Aviation Administration,"Irving, Texas",FV,112283,173980,1825,2026-12-02,2026-12-11,https://www.usajobs.gov:443/job/894694800
-"Supervisory Aviation Safety Inspector, Front Line Manager, Portland FSDO, NMSD64",Federal Aviation Administration,"Hillsboro, Oregon",FV,120440,186719,1825,2026-11-21,2026-12-02,https://www.usajobs.gov:443/job/893815300
 "Supervisory Aviation Technical Systems Specialist  (Manager, Technical Support)",Federal Aviation Administration,"Phoenix, Arizona",FV,95489,148037,2186,2026-12-01,2026-12-10,https://www.usajobs.gov:443/job/894608400
 Supervisory General Engineer,Federal Aviation Administration,"Fort Worth, Texas",FV,124957,193721,0801,2026-11-20,2026-12-03,https://www.usajobs.gov:443/job/893653200
+Supervisory IT Specialist,Federal Aviation Administration,"Atlanta, Georgia",FV,112283,173980,2210,2026-12-03,2026-12-14,https://www.usajobs.gov:443/job/894932700
 Supervisory IT Specialist,Federal Aviation Administration,"Olathe, Kansas",FV,113603,176120,2210,2026-12-02,2026-12-11,https://www.usajobs.gov:443/job/894815400
 Technical Operations (AJW) Airway Transportation Systems Specialist Employee Requested Reassignment,Federal Aviation Administration,"Saint Croix, Virgin Islands",FV,46366,146571,2101,2026-09-15,2027-09-14,https://www.usajobs.gov:443/job/846713900
 Civil Engineer (Highway) - DIRECT HIRE,Federal Highway Administration,"Juneau, Alaska",GS,101206,158322,0810,2026-12-02,2026-12-15,https://www.usajobs.gov:443/job/894826500
@@ -127,6 +141,7 @@ Civil Engineer (Structural) - DIRECT HIRE,Federal Highway Administration,"Carson
 Civil Engineer (Structural) - DIRECT HIRE,Federal Highway Administration,"Cheyenne, Wyoming",GS,89508,138370,0810,2026-11-05,2027-01-05,https://www.usajobs.gov:443/job/891846200
 Civil Engineer (Structural) - DIRECT HIRE,Federal Highway Administration,"Lincoln, Nebraska",GS,89508,138370,0810,2026-11-19,2026-12-03,https://www.usajobs.gov:443/job/893366500
 "Director, Office of Legislative Affairs and Policy Communications",Federal Highway Administration,"Washington, District of Columbia",ES,151661,218800,0340,2026-11-04,2026-12-04,https://www.usajobs.gov:443/job/886332300
+Human Resources Specialist (Staffing) ,Federal Highway Administration,"Washington, District of Columbia",GS,78972,158322,0201,2026-12-03,2026-12-09,https://www.usajobs.gov:443/job/895128500
 Supervisory Human Resources Specialist ,Federal Motor Carrier Safety Administration,"Washington, District of Columbia",GS,169279,197200,0201,2026-12-01,2026-12-07,https://www.usajobs.gov:443/job/894671400
 Human Resources Specialist (ER-LR),Federal Railroad Administration,"Washington, District of Columbia",GS,143913,187093,0201,2026-11-02,2026-12-16,https://www.usajobs.gov:443/job/891153400
 Special Assistant ,Federal Railroad Administration,"Washington, District of Columbia",GS,143913,187093,0301,2026-11-20,2026-12-03,https://www.usajobs.gov:443/job/893643900
@@ -135,13 +150,15 @@ Contract Specialist - DIRECT HIRE,Great Lakes Saint Lawrence Seaway Development 
 Maintenance Mechanic Supervisor (Open to both U.S. Citizens and Federal Employees),Great Lakes Saint Lawrence Seaway Development Corporation,"Massena, New York",WS,43.24,50.39,4749,2026-11-16,2027-02-16,https://www.usajobs.gov:443/job/892996300
 Marine Transportation Supervisor (Vessel Master) (Open to both U.S. Citizens and Federal Employees),Great Lakes Saint Lawrence Seaway Development Corporation,"Massena, New York",GS,125776,163514,2150,2026-11-23,2027-05-17,https://www.usajobs.gov:443/job/893952700
 Attorney Advisor (Contracts),Maritime Administration,"Washington, District of Columbia",GS,89924,138136,0905,2026-11-23,2026-12-03,https://www.usajobs.gov:443/job/893930300
+Deputy Program Manager (Open to both U.S. Citizens and Federal Employees),Maritime Administration,"Washington, District of Columbia",GS,143913,187093,0340,2026-12-03,2026-12-16,https://www.usajobs.gov:443/job/895162800
 Financial Program Specialist - DIRECT HIRE,Maritime Administration,"Kings Point, New York",GS,105481,137128,0501,2026-11-23,2026-12-07,https://www.usajobs.gov:443/job/894039000
 General Engineer - DIRECT HIRE,Maritime Administration,"Washington, District of Columbia",GS,85447,158322,0801,2026-11-18,2026-12-07,https://www.usajobs.gov:443/job/893463500
 Human Resources Specialist (ER/LR),Maritime Administration,"Washington, District of Columbia",GS,102415,133142,0201,2026-11-25,2026-12-04,https://www.usajobs.gov:443/job/894372500
 Human Resources Specialist (Recruitment and Placement) (P) (DIRECT HIRE),Maritime Administration,"Kings Point, New York",GS,88005,137128,0201,2026-10-07,2026-12-07,https://www.usajobs.gov:443/job/888011500
-Marine Engineer (Assistant/Associate) Professor,Maritime Administration,"Kings Point, New York",AD,85746,145467,0801,2026-11-12,2026-12-09,https://www.usajobs.gov:443/job/892556900
+Marine Engineer (Assistant/Associate) Professor,Maritime Administration,"Kings Point, New York",AD,85746,145467,0801,2026-11-12,2026-12-30,https://www.usajobs.gov:443/job/892556900
+Marine Surveyor (Open to both U.S. Citizens and Federal Employees),Maritime Administration,"Oakland, California",GS,80465,172980,0873,2026-12-03,2026-12-14,https://www.usajobs.gov:443/job/895153000
 Security Specialist (Open to both U.S. Citizens and Federal Employees),Maritime Administration,"Kings Point, New York",GS,72737,137128,0080,2026-12-02,2026-12-07,https://www.usajobs.gov:443/job/894973600
-Sports Specialist (Athletic Trainer),Maritime Administration,"Kings Point, New York",AD,70947,85746,0030,2026-11-02,2026-12-02,https://www.usajobs.gov:443/job/891152400
+Staff Assistant (OA) (Open to both U.S. Citizens and Federal Employees),Maritime Administration,"Kings Point, New York",GS,65855,85609,0303,2026-12-03,2026-12-14,https://www.usajobs.gov:443/job/895047200
 Highway Safety Specialist (Open to both U.S. Citizens and Federal Employees),National Highway Traffic Safety Administration,"Washington, District of Columbia",GS,85447,158322,2125,2026-12-02,2026-12-16,https://www.usajobs.gov:443/job/894692100
 Auditor,Office of Inspector General,"District of Columbia, District of Columbia",GS,102415,158322,0511,2026-12-01,2026-12-08,https://www.usajobs.gov:443/job/894782500
 Human Resources Specialist (Employee Relations),Office of Inspector General,"Washington, District of Columbia",GS,121785,158322,0201,2026-11-16,2026-12-04,https://www.usajobs.gov:443/job/893110300
@@ -149,10 +166,8 @@ Student Trainee (Data Scientist) Pathways Intern,Office of Inspector General,"Wa
 Student Trainee (Financial Auditor) Pathways Intern,Office of Inspector General,"Washington, District of Columbia",GS,53361,75059,0599,2026-11-16,2026-12-15,https://www.usajobs.gov:443/job/893035000
 Student Trainee (Performance Auditor) Pathways Intern,Office of Inspector General,"Washington, District of Columbia",GS,53361,75059,0599,2026-11-16,2026-12-15,https://www.usajobs.gov:443/job/893034400
 Supervisory Auditor (IT Project Manager),Office of Inspector General,"Washington, District of Columbia",GS,143913,187093,0511,2026-11-19,2026-12-03,https://www.usajobs.gov:443/job/893445800
-Administrative Officer,Office of the Secretary of Transportation,"Lakewood, Colorado",GS,118675,187093,0341,2026-11-24,2026-12-02,https://www.usajobs.gov:443/job/894128100
 Assistant General Counsel,Office of the Secretary of Transportation,"Washington, District of Columbia",ES,151661,218800,0905,2026-11-19,2026-12-09,https://www.usajobs.gov:443/job/893618500
 Aviation Policy Advisor (ICAO Attache) (Open to both U.S. Citizens and Federal Employees),Office of the Secretary of Transportation,"Washington, District of Columbia",GS,169279,197200,2101,2026-11-30,2026-12-30,https://www.usajobs.gov:443/job/894497500
 "Director, Office of Environment and Permitting",Office of the Secretary of Transportation,"Washington, District of Columbia",ES,151661,218800,0340,2026-11-13,2026-12-07,https://www.usajobs.gov:443/job/892784400
-Supervisory Financial Management Specialist (Open to both U.S. Citizens and Federal Employees),Office of the Secretary of Transportation,"Washington, District of Columbia",GS,169279,197200,0501,2026-11-19,2026-12-02,https://www.usajobs.gov:443/job/893526300
 General Engineer (Inspector) - DIRECT HIRE,Pipeline and Hazardous Materials Safety Administration,"Anchorage, Alaska",GS,63163,163062,0801,2026-11-18,2026-12-18,https://www.usajobs.gov:443/job/893552100
 General Engineer (Liquefied Natural Gas (LNG),Pipeline and Hazardous Materials Safety Administration,"Lake Charles, Louisiana",GS,74678,133142,0801,2026-11-17,2026-12-07,https://www.usajobs.gov:443/job/893225400
