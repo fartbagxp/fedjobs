@@ -172,20 +172,20 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 ## Data Stats
 
-> Last updated: **2026-12-04**
+> Last updated: **2026-12-05**
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
 | Total unique job postings tracked | **20,507** |
-| Currently active positions        | **1,126**  |
+| Currently active positions        | **1,146**  |
 
 ### Active Positions by Job Series
 
 | Series | Name                        | Active Postings |
 | ------ | --------------------------- | --------------- |
-| 0854   | Computer Engineering (0854) | 30              |
-| 1550   | Computer Science (1550)     | 27              |
-| 1560   | Data Science (1560)         | 14              |
+| 0854   | Computer Engineering (0854) | 34              |
+| 1550   | Computer Science (1550)     | 38              |
+| 1560   | Data Science (1560)         | 17              |
 | 2210   | IT Management (2210)        | 250             |
 
 ### Top Agencies (Active Postings)
@@ -193,14 +193,14 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 | Agency                                   | Active Postings |
 | ---------------------------------------- | --------------- |
 | Veterans Health Administration           | 240             |
-| Indian Health Service                    | 199             |
-| Federal Aviation Administration          | 133             |
-| Department of State Headquarters         | 49              |
-| Internal Revenue Service                 | 49              |
-| Air National Guard Units                 | 22              |
-| U.S. Mint                                | 21              |
+| Indian Health Service                    | 194             |
+| Federal Aviation Administration          | 132             |
+| Internal Revenue Service                 | 54              |
+| Department of State Headquarters         | 52              |
+| Air National Guard Units                 | 24              |
+| U.S. Mint                                | 23              |
+| Naval Air Systems Command                | 21              |
+| Centers for Medicare & Medicaid Services | 21              |
 | Social Security Administration           | 20              |
-| Centers for Medicare & Medicaid Services | 19              |
-| Naval Air Systems Command                | 15              |
 
 <!-- STATS_END -->
