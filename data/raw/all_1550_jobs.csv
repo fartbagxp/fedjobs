@@ -1,4 +1,5 @@
 Position Title,Agency,Location,Grade,Salary Min,Salary Max,Job Code,Opening Date,Closing Date,Job URL
+Computer Scientist,"Agriculture, Office of the Chief Financial Officer","New Orleans, Louisiana",GS,125776,163514,1550,2026-12-04,2026-12-17,https://www.usajobs.gov:443/job/895262500
 COMPUTER ENGINEER,Air Combat Command,"Eglin AFB, Florida",GS,106437,138370,0854,2026-01-21,2026-01-29,https://www.usajobs.gov:443/job/855038500
 COMPUTER ENGINEER (INTERDISCIPLINARY),Air Combat Command,"Eglin AFB, Florida",GS,50460,116362,0854,2026-01-07,2026-01-13,https://www.usajobs.gov:443/job/853675400
 COMPUTER SCIENTIST,Air Combat Command,"Eglin AFB, Florida",GS,106437,138370,1550,2026-01-05,2026-01-12,https://www.usajobs.gov:443/job/853583900
@@ -192,6 +193,7 @@ Interdisciplinary (CYBER),Defense Information Systems Agency,"Scott AFB, Illinoi
 Interdisciplinary (Cyber),Defense Information Systems Agency,"Fort Meade, Maryland",GG,143913,187093,0854,2026-08-19,2026-08-29,https://www.usajobs.gov:443/job/881099800
 Interdisciplinary (Cyber),Defense Information Systems Agency,"Fort Meade, Maryland",GG,143913,187093,0854,2026-09-11,2026-09-18,https://www.usajobs.gov:443/job/884267300
 Interdisciplinary (Cyber),Defense Information Systems Agency,"Fort Meade, Maryland",GG,169279,197200,0854,2026-10-01,2026-10-08,https://www.usajobs.gov:443/job/886931600
+Interdisciplinary (Cyber),Defense Information Systems Agency,"Hill AFB, Utah",GG,115475,157818,0854,2026-12-04,2026-12-14,https://www.usajobs.gov:443/job/895080000
 Interdisciplinary - CES Recent Graduate,Defense Information Systems Agency,"Fort Meade, Maryland",GG,70623,158322,0854,2026-08-31,2026-09-06,https://www.usajobs.gov:443/job/882756600
 Interdisciplinary - CES Recent Graduate,Defense Information Systems Agency,"Fort Meade, Maryland",GG,57736,111087,0854,2026-11-09,2026-11-16,https://www.usajobs.gov:443/job/891969200
 Interdisciplinary - CES Recent Graduate,Defense Information Systems Agency,"Huachuca City, Arizona",GG,57736,91815,0854,2026-10-16,2026-10-23,https://www.usajobs.gov:443/job/888784900
@@ -332,6 +334,7 @@ Scientific Programmer (Computer Scientist),National Telecommunications and Infor
 Scientific Programmer (Computer Scientist),National Telecommunications and Information Administration,"Boulder, Colorado",ZP,83265,129742,1550,2026-03-18,2026-03-24,https://www.usajobs.gov:443/job/861633700
 Scientific Programmer (Computer Scientist),National Telecommunications and Information Administration,"Boulder, Colorado",ZP,83265,129742,1550,2026-03-18,2026-03-24,https://www.usajobs.gov:443/job/861634400
 Scientific Programmer (Computer Scientist),National Telecommunications and Information Administration,"Boulder, Colorado",ZP,118675,182316,1550,2026-03-18,2026-03-24,https://www.usajobs.gov:443/job/861634900
+COMPUTER SCIENTIST,Naval Air Systems Command,"Lakehurst, New Jersey",DP,105481,163062,1550,2026-12-04,2026-12-14,https://www.usajobs.gov:443/job/894844000
 COMPUTER SCIENTIST,Naval Air Systems Command,"Lakehurst, New Jersey",GS,125431,163062,1550,2026-02-03,2026-02-12,https://www.usajobs.gov:443/job/855755700
 COMPUTER SCIENTIST,Naval Air Systems Command,"Lakehurst, New Jersey",GS,125431,163062,1550,2026-07-17,2026-07-27,https://www.usajobs.gov:443/job/876424300
 COMPUTER SCIENTIST,Naval Air Systems Command,"Patuxent River, Maryland",DP,102415,158322,1550,2026-02-02,2026-02-23,https://www.usajobs.gov:443/job/855931800
@@ -339,6 +342,7 @@ COMPUTER SCIENTIST,Naval Air Systems Command,"Patuxent River, Maryland",DP,14391
 COMPUTER SCIENTIST,Naval Air Systems Command,"Patuxent River, Maryland",DP,143913,197200,1550,2026-11-03,2026-11-10,https://www.usajobs.gov:443/job/891187100
 COMPUTER SCIENTIST,Naval Air Systems Command,"Point Mugu, California",DP,146632,197200,1550,2026-02-17,2026-02-23,https://www.usajobs.gov:443/job/857033800
 Computer Scientist,Naval Air Systems Command,"Lakehurst, New Jersey",GS,125431,163062,1550,2026-07-24,2026-08-03,https://www.usajobs.gov:443/job/877533800
+F-35 LIGHTNING II JOINT PROGRAM OFFICE - INTERDISCIPLINARY ENGINEER/PHYSICIST/ANALYST/SCIENTIST,Naval Air Systems Command,"Arlington County, Virginia",DP,143913,197200,0801,2026-12-04,2026-12-10,https://www.usajobs.gov:443/job/895028300
 F-35 LIGHTNING II JOINT PROGRAM OFFICE - INTERDISCIPLINARY ENGINEER/PHYSICIST/ANALYST/SCIENTIST,Naval Air Systems Command,"Arlington, Virginia",DP,143913,197200,0801,2026-08-17,2026-08-24,https://www.usajobs.gov:443/job/880748700
 GENERAL ENGINEER / COMPUTER ENGINEER / ELECTRONICS ENGINEER /  COMPUTER SCIENTIST,Naval Air Systems Command,"Patuxent River, Maryland",DP,102415,158322,0801,2026-11-25,2026-12-16,https://www.usajobs.gov:443/job/894122600
 INTERDISCIPLINARY,Naval Air Systems Command,"Patuxent River, Maryland",DP,143913,197200,0850,2026-08-03,2026-08-05,https://www.usajobs.gov:443/job/878565500
@@ -419,6 +423,8 @@ SUPERVISORY INTERDISCIPLINARY ENGINEER/SCIENTIST,Naval Air Systems Command,"Poin
 SUPERVISORY INTERDISCIPLINARY ENGINEER/SCIENTIST,Naval Air Systems Command,"Point Mugu, California",NM,124085,190627,0801,2026-08-17,2026-08-24,https://www.usajobs.gov:443/job/880184200
 SUPERVISORY INTERDISCIPLINARY ENGINEER/SCIENTIST,Naval Air Systems Command,"San Diego, California",DP,143677,186785,0854,2026-08-28,2026-08-31,https://www.usajobs.gov:443/job/882217800
 SUPERVISORY INTERDISCIPLINARY ENGINEER/SCIENTIST,Naval Air Systems Command,"San Diego, California",NM,143677,186785,0854,2026-09-04,2026-09-08,https://www.usajobs.gov:443/job/883204700
+SUPERVISORY INTERDISCIPLINARY GENERAL ENGINEER/PHYSICIST/OPERATIONS RESEARCH ANALYST/SCIENTIST,Naval Air Systems Command,"Patuxent River, Maryland",NM,143913,197200,0801,2026-12-04,2026-12-10,https://www.usajobs.gov:443/job/895112400
+SUPERVISORY INTERDISCIPLINARY PSYCHOLOGIST/ENGINEER/SCIENTIST,Naval Air Systems Command,"Orlando Naval Warfare Center, Florida",NM,125776,192331,0180,2026-12-04,2026-12-10,https://www.usajobs.gov:443/job/895019000
 Supervisory Interdisciplinary Engineer/Computer Scientist,Naval Air Systems Command,"Patuxent River, Maryland",NM,121785,187093,0850,2026-04-15,2026-04-28,https://www.usajobs.gov:443/job/865277600
 TECHNICAL DIRECTOR,Naval Facilities Engineering Systems Command,"Port Hueneme, California",SL,189725,228000,0801,2026-02-24,2026-03-11,https://www.usajobs.gov:443/job/858624600
 INTERDISCIPLINARY,Naval Intelligence Activity,"Dahlgren, Virginia",GG,146807,195200,0801,2025-12-29,2025-12-31,https://www.usajobs.gov:443/job/853222100
@@ -531,6 +537,7 @@ ENGINEER/SCIENTIST,Naval Sea Systems Command,"Dahlgren, Virginia",ND,70623,15832
 ENGINEER/SCIENTIST,Naval Sea Systems Command,"Dahlgren, Virginia",ND,143913,197200,0801,2026-09-14,2026-09-28,https://www.usajobs.gov:443/job/884433100
 ENGINEER/SCIENTIST,Naval Sea Systems Command,"Dahlgren, Virginia",ND,102415,158322,0801,2026-11-13,2027-05-14,https://www.usajobs.gov:443/job/892568000
 ENGINEER/SCIENTIST,Naval Sea Systems Command,"Dahlgren, Virginia",ND,143913,197200,0801,2026-11-23,2026-12-07,https://www.usajobs.gov:443/job/893710800
+ENGINEER/SCIENTIST,Naval Sea Systems Command,"Dahlgren, Virginia",ND,41341,158322,0801,2026-12-04,2027-12-03,https://www.usajobs.gov:443/job/895356900
 ENGINEER/SCIENTIST,Naval Sea Systems Command,"Dam Neck Naval Facility, Virginia Beach, Virginia",ND,89939,139036,0854,2025-10-27,2026-04-24,https://www.usajobs.gov:443/job/848864700
 ENGINEER/SCIENTIST,Naval Sea Systems Command,"Dam Neck Naval Facility, Virginia Beach, Virginia",ND,127646,195190,0801,2026-02-12,2026-02-25,https://www.usajobs.gov:443/job/857234500
 ENGINEER/SCIENTIST,Naval Sea Systems Command,"Huntsville, Alabama",ND,125776,192331,0801,2026-08-10,2026-08-19,https://www.usajobs.gov:443/job/879906700
@@ -602,6 +609,7 @@ PRINCIPAL TECHNICAL MANAGER FOR SENSORS AND SONAR SYSTEMS,Naval Sea Systems Comm
 PRINCIPAL TECHNICAL MANAGER USW PAYLOAD DEPLOYMENT SYSTEMS DEPARTMENT,Naval Sea Systems Command,"Naval Base Newport, Rhode Island",ND,192695,209600,0830,2026-09-28,2026-10-12,https://www.usajobs.gov:443/job/886452700
 "PRINCIPAL TECHNICAL MANAGER, HEAD, SUBSEA AND SEABED WARFARE AND MARITIME OPERATIONS DEPARTMENT",Naval Sea Systems Command,"Panama City Naval Surface Warfare Center, Florida",ND,170138,209600,0801,2026-10-23,2026-11-06,https://www.usajobs.gov:443/job/889838800
 PROGRAM MANAGER,Naval Sea Systems Command,"Dahlgren, Virginia",ND,143913,197200,0801,2026-07-01,2026-07-14,https://www.usajobs.gov:443/job/874360000
+PROGRAM MANAGER,Naval Sea Systems Command,"Dam Neck Naval Facility, Virginia Beach, Virginia",ND,127646,195190,1550,2026-12-04,2026-12-17,https://www.usajobs.gov:443/job/895226000
 PULSED LASER PORTFOLIO PROGRAM OFFICER,Naval Sea Systems Command,"Dahlgren, Virginia",ND,143913,197200,0801,2026-05-12,2026-05-26,https://www.usajobs.gov:443/job/868457600
 SCIENTIST,Naval Sea Systems Command,"Indian Head, Maryland",ND,70623,158322,1550,2026-04-24,2026-05-01,https://www.usajobs.gov:443/job/866690100
 SCIENTIST,Naval Sea Systems Command,"Naval Base Newport, Rhode Island",ND,101375,156715,1550,2026-08-21,2026-09-03,https://www.usajobs.gov:443/job/881521700
@@ -614,7 +622,9 @@ SUPERVISORY ENGINEER/ SCIENTIST or  MANAGER,Naval Sea Systems Command,"Naval Bas
 SUPERVISORY ENGINEER/SCIENTIST,Naval Sea Systems Command,"Naval Base Newport, Rhode Island",ND,101375,156715,0401,2026-08-21,2026-09-03,https://www.usajobs.gov:443/job/881600800
 SUPERVISORY ENGINEER/SCIENTIST,Naval Sea Systems Command,"Naval Base Newport, Rhode Island",ND,101375,197200,0801,2026-09-15,2026-09-28,https://www.usajobs.gov:443/job/884504900
 SUPERVISORY ENGINEER/SCIENTIST,Naval Sea Systems Command,"Naval Base Newport, Rhode Island",ND,101375,197200,0801,2026-10-22,2026-11-04,https://www.usajobs.gov:443/job/889603800
+SUPERVISORY ENGINEER/SCIENTIST,Naval Sea Systems Command,"Naval Base Newport, Rhode Island",ND,101375,197200,0801,2026-12-04,2026-12-14,https://www.usajobs.gov:443/job/895236000
 SUPERVISORY ENGINEER/SCIENTIST or MANAGER,Naval Sea Systems Command,"Naval Base Newport, Rhode Island",ND,101375,197200,0830,2026-09-25,2026-10-08,https://www.usajobs.gov:443/job/886218800
+SUPERVISORY ENGINEER/SCIENTIST or MANAGER,Naval Sea Systems Command,"Naval Base Newport, Rhode Island",ND,101375,197200,0830,2026-12-04,2026-12-17,https://www.usajobs.gov:443/job/895235400
 SUPV ENGINEER/SCIENTIST or MANAGER,Naval Sea Systems Command,"Naval Base Newport, Rhode Island",ND,101375,197200,0830,2026-06-18,2026-06-29,https://www.usajobs.gov:443/job/873427300
 SUPV ENGINEER/SCIENTIST or MANAGER,Naval Sea Systems Command,"Naval Base Newport, Rhode Island",ND,101375,197200,0801,2026-07-20,2026-07-31,https://www.usajobs.gov:443/job/876781600
 TECHNICAL PROJECT MANAGER,Naval Sea Systems Command,"Corona, California",ND,146632,197200,0801,2026-02-24,2026-03-02,https://www.usajobs.gov:443/job/858593600
@@ -669,6 +679,7 @@ Computer Scientist,U.S. Army Corps of Engineers,"Davis, California",GS,43106,118
 Computer Scientist,U.S. Army Corps of Engineers,"Vicksburg, Mississippi",DB,40736,97087,1550,2026-09-04,2026-09-18,https://www.usajobs.gov:443/job/883565600
 INTERDISCIPLINARY,U.S. Army Corps of Engineers,"Mobile, Alabama",GS,106437,138370,0854,2026-07-17,2026-07-24,https://www.usajobs.gov:443/job/876824100
 INTERDISCIPLINARY,U.S. Army Corps of Engineers,"Norfolk, Virginia",GS,51210,81436,0150,2026-11-04,2026-11-17,https://www.usajobs.gov:443/job/891482700
+Interdisciplinary,U.S. Army Corps of Engineers,"District of Columbia, District of Columbia",DB,169279,197200,0150,2026-12-04,2026-12-18,https://www.usajobs.gov:443/job/895147300
 Interdisciplinary,U.S. Army Corps of Engineers,"Vicksburg, Mississippi",DB,147945,192331,0401,2026-08-24,2026-09-02,https://www.usajobs.gov:443/job/881809400
 Interdisciplinary,U.S. Army Corps of Engineers,"Vicksburg, Mississippi",DB,147945,192331,0401,2026-08-24,2026-09-02,https://www.usajobs.gov:443/job/881811400
 Interdisciplinary,U.S. Army Corps of Engineers,"Vicksburg, Mississippi",DB,147945,192331,0801,2026-11-30,2026-12-06,https://www.usajobs.gov:443/job/894369900
@@ -685,12 +696,14 @@ Interdisciplinary,U.S. Army Cyber Command,"Wiesbaden, Germany",GG,131841,180186,
 Interdisciplinary,U.S. Army Cyber Command,"Wiesbaden, Germany",GG,131841,180186,0854,2026-09-25,2026-10-09,https://www.usajobs.gov:443/job/886320200
 SUPERVISORY INTERDISCIPLINARY,U.S. Army Cyber Command,"Fort Huachuca, Arizona",GG,133233,182092,0854,2026-11-03,2026-11-12,https://www.usajobs.gov:443/job/890936000
 SUPERVISORY INTERDISCIPLINARY,U.S. Army Cyber Command,"Fort Huachuca, Arizona",GG,133233,182092,0854,2026-11-11,2026-11-24,https://www.usajobs.gov:443/job/892454000
+Interdisciplinary (CompEngrElectronicsEngrPysSciOpsResAnalystCompSciElectriclEngrPhysicist),U.S. Army Intelligence and Security Command,"Charlottesville, Virginia",GG,148275,192764,0850,2026-12-04,2026-12-14,https://www.usajobs.gov:443/job/895219600
 Interdisciplinary(BiologistGenEngrPhySciOpsResearchAnalystCompSci),U.S. Army Intelligence and Security Command,"Charlottesville, Virginia",GG,132751,172578,0401,2026-11-10,2026-11-16,https://www.usajobs.gov:443/job/892293500
 COMPUTER SCIENTIST,U.S. Army Test and Evaluation Command,"Aberdeen Proving Ground, Maryland",NH,143913,197200,1550,2026-04-21,2026-04-24,https://www.usajobs.gov:443/job/865918300
 Interdisciplinary,U.S. Army Test and Evaluation Command,"Aberdeen Proving Ground, Maryland",NH,143913,197200,0801,2026-04-07,2026-04-09,https://www.usajobs.gov:443/job/864069200
 Interdisciplinary,U.S. Army Test and Evaluation Command,"Aberdeen Proving Ground, Maryland",NH,102415,158322,0801,2026-07-21,2026-07-23,https://www.usajobs.gov:443/job/877281000
 Interdisciplinary,U.S. Army Test and Evaluation Command,"Aberdeen Proving Ground, Maryland",NH,143913,197200,1515,2026-08-21,2026-08-26,https://www.usajobs.gov:443/job/881428400
 Interdisciplinary,U.S. Army Test and Evaluation Command,"Aberdeen Proving Ground, Maryland",NH,102415,158322,0801,2026-09-24,2026-09-28,https://www.usajobs.gov:443/job/885862900
+Interdisciplinary,U.S. Army Test and Evaluation Command,"Aberdeen Proving Ground, Maryland",NH,143913,197200,0801,2026-12-04,2026-12-08,https://www.usajobs.gov:443/job/894950000
 Supervisory Interdisciplinary,U.S. Army Test and Evaluation Command,"Aberdeen Proving Ground, Maryland",NH,143913,197200,0801,2026-04-03,2026-04-07,https://www.usajobs.gov:443/job/863775400
 Supervisory Interdisciplinary,U.S. Army Test and Evaluation Command,"Fort Hood, Texas",NH,125776,192331,0801,2026-06-16,2026-06-18,https://www.usajobs.gov:443/job/873262500
 Supervisory Interdisciplinary,U.S. Army Test and Evaluation Command,"Fort Huachuca, Arizona",GS,128162,166615,0855,2026-07-22,2026-07-24,https://www.usajobs.gov:443/job/877246800
