@@ -176,7 +176,7 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
-| Total unique job postings tracked | **20,667** |
+| Total unique job postings tracked | **20,669** |
 | Currently active positions        | **1,144**  |
 
 ### Active Positions by Job Series
