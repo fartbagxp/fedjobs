@@ -172,20 +172,20 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 ## Data Stats
 
-> Last updated: **2026-12-08**
+> Last updated: **2026-12-09**
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
 | Total unique job postings tracked | **20,841** |
-| Currently active positions        | **1,150**  |
+| Currently active positions        | **1,155**  |
 
 ### Active Positions by Job Series
 
 | Series | Name                        | Active Postings |
 | ------ | --------------------------- | --------------- |
-| 0854   | Computer Engineering (0854) | 35              |
-| 1550   | Computer Science (1550)     | 41              |
-| 1560   | Data Science (1560)         | 16              |
+| 0854   | Computer Engineering (0854) | 37              |
+| 1550   | Computer Science (1550)     | 44              |
+| 1560   | Data Science (1560)         | 14              |
 | 2210   | IT Management (2210)        | 250             |
 
 ### Top Agencies (Active Postings)
@@ -193,14 +193,14 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 | Agency                                   | Active Postings |
 | ---------------------------------------- | --------------- |
 | Veterans Health Administration           | 240             |
-| Indian Health Service                    | 194             |
-| Federal Aviation Administration          | 126             |
-| Internal Revenue Service                 | 65              |
-| Department of State Headquarters         | 46              |
-| U.S. Mint                                | 23              |
-| Centers for Medicare & Medicaid Services | 23              |
-| Naval Air Systems Command                | 22              |
-| Air National Guard Units                 | 21              |
+| Indian Health Service                    | 195             |
+| Federal Aviation Administration          | 131             |
+| Internal Revenue Service                 | 62              |
+| Department of State Headquarters         | 53              |
+| Naval Sea Systems Command                | 22              |
+| Air National Guard Units                 | 22              |
+| Naval Air Systems Command                | 21              |
 | Social Security Administration           | 20              |
+| Centers for Medicare & Medicaid Services | 19              |
 
 <!-- STATS_END -->
