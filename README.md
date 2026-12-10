@@ -172,20 +172,20 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 ## Data Stats
 
-> Last updated: **2026-12-09**
+> Last updated: **2026-12-10**
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
 | Total unique job postings tracked | **20,928** |
-| Currently active positions        | **1,155**  |
+| Currently active positions        | **1,180**  |
 
 ### Active Positions by Job Series
 
 | Series | Name                        | Active Postings |
 | ------ | --------------------------- | --------------- |
-| 0854   | Computer Engineering (0854) | 37              |
-| 1550   | Computer Science (1550)     | 44              |
-| 1560   | Data Science (1560)         | 14              |
+| 0854   | Computer Engineering (0854) | 38              |
+| 1550   | Computer Science (1550)     | 45              |
+| 1560   | Data Science (1560)         | 16              |
 | 2210   | IT Management (2210)        | 250             |
 
 ### Top Agencies (Active Postings)
@@ -194,12 +194,12 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 | ---------------------------------------- | --------------- |
 | Veterans Health Administration           | 240             |
 | Indian Health Service                    | 195             |
-| Federal Aviation Administration          | 131             |
-| Internal Revenue Service                 | 62              |
-| Department of State Headquarters         | 53              |
-| Naval Sea Systems Command                | 22              |
+| Federal Aviation Administration          | 129             |
+| Internal Revenue Service                 | 67              |
+| Department of State Headquarters         | 64              |
 | Air National Guard Units                 | 22              |
-| Naval Air Systems Command                | 21              |
+| Naval Sea Systems Command                | 21              |
+| Naval Air Systems Command                | 20              |
 | Social Security Administration           | 20              |
 | Centers for Medicare & Medicaid Services | 19              |
 
