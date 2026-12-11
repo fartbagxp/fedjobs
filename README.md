@@ -176,7 +176,7 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
-| Total unique job postings tracked | **21,040** |
+| Total unique job postings tracked | **21,165** |
 | Currently active positions        | **1,229**  |
 
 ### Active Positions by Job Series
@@ -201,6 +201,6 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 | Naval Sea Systems Command        | 22              |
 | U.S. Army Cyber Command          | 21              |
 | Office of Personnel Management   | 20              |
-| Social Security Administration   | 20              |
+| National Institutes of Health    | 20              |
 
 <!-- STATS_END -->
