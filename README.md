@@ -172,20 +172,20 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 ## Data Stats
 
-> Last updated: **2026-12-11**
+> Last updated: **2026-12-12**
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
 | Total unique job postings tracked | **21,165** |
-| Currently active positions        | **1,229**  |
+| Currently active positions        | **1,205**  |
 
 ### Active Positions by Job Series
 
 | Series | Name                        | Active Postings |
 | ------ | --------------------------- | --------------- |
-| 0854   | Computer Engineering (0854) | 40              |
-| 1550   | Computer Science (1550)     | 49              |
-| 1560   | Data Science (1560)         | 15              |
+| 0854   | Computer Engineering (0854) | 38              |
+| 1550   | Computer Science (1550)     | 48              |
+| 1560   | Data Science (1560)         | 14              |
 | 2210   | IT Management (2210)        | 250             |
 
 ### Top Agencies (Active Postings)
@@ -193,14 +193,14 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 | Agency                           | Active Postings |
 | -------------------------------- | --------------- |
 | Veterans Health Administration   | 240             |
-| Indian Health Service            | 192             |
-| Federal Aviation Administration  | 127             |
-| Department of State Headquarters | 93              |
-| Internal Revenue Service         | 78              |
-| Air National Guard Units         | 23              |
+| Indian Health Service            | 200             |
+| Federal Aviation Administration  | 124             |
+| Department of State Headquarters | 94              |
+| Internal Revenue Service         | 62              |
+| Air National Guard Units         | 24              |
+| U.S. Army Cyber Command          | 23              |
 | Naval Sea Systems Command        | 22              |
-| U.S. Army Cyber Command          | 21              |
-| Office of Personnel Management   | 20              |
-| National Institutes of Health    | 20              |
+| Social Security Administration   | 20              |
+| Office of Personnel Management   | 19              |
 
 <!-- STATS_END -->
