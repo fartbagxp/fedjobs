@@ -1,12 +1,10 @@
 Position Title,Agency,Location,Grade,Salary Min,Salary Max,Job Code,Opening Date,Closing Date,Job URL
 Public Health Advisor,Administration for Strategic Preparedness and Response,"Mangilao, Guam",GS,90925,118204,0685,2026-12-09,2026-12-18,https://www.usajobs.gov:443/job/895463900
 Electronics Technician,Centers for Disease Control and Prevention,"Pittsburgh, Pennsylvania",GS,52171,67824,0856,2026-12-04,2026-12-17,https://www.usajobs.gov:443/job/894965900
-Epidemiologist,Centers for Disease Control and Prevention,"Atlanta, Georgia",GS,112556,146325,0601,2026-12-02,2026-12-15,https://www.usajobs.gov:443/job/893969300
-Personnel Security Specialist,Centers for Disease Control and Prevention,"Atlanta, Georgia",GS,112556,146325,0080,2026-12-10,2026-12-15,https://www.usajobs.gov:443/job/895658100
-Public Health Analyst (Policy and Issues Management),Centers for Disease Control and Prevention,"Atlanta, Georgia",GS,156451,197200,0685,2026-12-07,2026-12-15,https://www.usajobs.gov:443/job/895086500
+Epidemiologist,Centers for Disease Control and Prevention,"Atlanta, Georgia",GS,112556,146325,0601,2026-12-14,2026-12-21,https://www.usajobs.gov:443/job/895915300
+Public Health Advisor,Centers for Disease Control and Prevention,"Atlanta, Georgia",GS,94654,123052,0685,2026-12-10,2026-12-18,https://www.usajobs.gov:443/job/895899600
+Public Health Analyst (POLICY / ISSUES MANAGEMENT),Centers for Disease Control and Prevention,"Atlanta, Georgia",GS,133007,172915,0685,2026-12-10,2026-12-18,https://www.usajobs.gov:443/job/895976700
 Supervisory Health Scientist,Centers for Disease Control and Prevention,"Atlanta, Georgia",GS,156451,197200,0601,2026-12-10,2026-12-18,https://www.usajobs.gov:443/job/895824300
-Supervisory Information Technology Specialist (Customer Support/Security),Centers for Disease Control and Prevention,"Atlanta, Georgia",GS,156451,197200,2210,2026-12-10,2026-12-15,https://www.usajobs.gov:443/job/895788500
-Supervisory Research Epidemiologist/Branch Chief,Centers for Disease Control and Prevention,"Morgantown, West Virginia",GS,147945,192331,0601,2026-12-07,2026-12-15,https://www.usajobs.gov:443/job/895155700
 Attorney-Adviser,Centers for Medicare & Medicaid Services,"Woodlawn, Maryland",GS,85477,133142,0905,2026-12-07,2027-02-05,https://www.usajobs.gov:443/job/895353100
 Contract Specialist,Centers for Medicare & Medicaid Services,"San Francisco, California",GS,108173,172980,1102,2026-07-14,2027-01-15,https://www.usajobs.gov:443/job/876499100
 Contract Specialist,Centers for Medicare & Medicaid Services,"San Francisco, California",GS,75897,111087,1102,2026-07-14,2027-01-15,https://www.usajobs.gov:443/job/876500300
@@ -16,15 +14,22 @@ Grants Management Specialist,Centers for Medicare & Medicaid Services,"San Franc
 Health Insurance Specialist,Centers for Medicare & Medicaid Services,"Washington, District of Columbia",GS,102415,133142,0107,2026-12-09,2026-12-22,https://www.usajobs.gov:443/job/895646500
 Health Insurance Specialist,Centers for Medicare & Medicaid Services,"Washington, District of Columbia",GS,70623,111087,0107,2026-12-09,2026-12-22,https://www.usajobs.gov:443/job/895646700
 Health Insurance Specialist (Technical Director),Centers for Medicare & Medicaid Services,"Boston, Massachusetts",GS,142452,187093,0107,2026-12-04,2026-12-18,https://www.usajobs.gov:443/job/895342100
-IT Product Manager,Centers for Medicare & Medicaid Services,"Denver, Colorado",GS,90925,118204,2210,2026-12-01,2026-12-15,https://www.usajobs.gov:443/job/894275600
+Health Insurance Specialist-Senior Advisor,Centers for Medicare & Medicaid Services,"Albuquerque, New Mexico",GS,107446,139684,0107,2026-12-10,2026-12-16,https://www.usajobs.gov:443/job/895892100
+Intelligence Specialist,Centers for Medicare & Medicaid Services,"Woodlawn, Maryland",GS,121785,158322,0132,2026-12-10,2026-12-16,https://www.usajobs.gov:443/job/895941900
+Pharmaceutical Price Advisor (Domestic Policy),Centers for Medicare & Medicaid Services,"Albuquerque, New Mexico",GS,126384,164301,0107,2026-12-10,2026-12-16,https://www.usajobs.gov:443/job/896000800
+Pharmaceutical Price Advisor (International Policy),Centers for Medicare & Medicaid Services,"Albuquerque, New Mexico",GS,126384,164301,0107,2026-12-10,2026-12-16,https://www.usajobs.gov:443/job/896002100
 Physician,Centers for Medicare & Medicaid Services,"Denver, Colorado",GS,126384,164301,0602,2026-12-04,2026-12-18,https://www.usajobs.gov:443/job/895110800
 Social Science Research Analyst,Centers for Medicare & Medicaid Services,"San Francisco, California",GS,108173,172980,0101,2026-11-17,2027-02-17,https://www.usajobs.gov:443/job/893075000
 Supervisory Actuary,Centers for Medicare & Medicaid Services,"San Francisco, California",GS,150359,197200,1510,2026-12-07,2026-12-23,https://www.usajobs.gov:443/job/895503300
+Supervisory Health Insurance Specialist,Centers for Medicare & Medicaid Services,"Atlanta, Georgia",GS,126384,164301,0107,2026-12-10,2026-12-16,https://www.usajobs.gov:443/job/896008100
+Supervisory Health Insurance Specialist (Division Director),Centers for Medicare & Medicaid Services,"Woodlawn, Maryland",GS,169279,197200,0107,2026-12-10,2026-12-16,https://www.usajobs.gov:443/job/895947100
+Supervisory Human Resources Specialist- Division Director,Centers for Medicare & Medicaid Services,"Atlanta, Georgia",GS,156451,197200,0201,2026-12-11,2026-12-17,https://www.usajobs.gov:443/job/895933200
+Supv Human Resources Spec- Division Director,Centers for Medicare & Medicaid Services,"Atlanta, Georgia",GS,156451,197200,0201,2026-12-11,2026-12-17,https://www.usajobs.gov:443/job/895935800
+"Associate Director, Financial Statements and Analysis",Food and Drug Administration,"Silver Spring, Maryland",AD,169279,232306,0510,2026-12-09,2026-12-22,https://www.usajobs.gov:443/job/895882400
 Consumer Safety Officer,Food and Drug Administration,"Silver Spring, Maryland",GS,76463,99404,0696,2026-12-02,2026-12-17,https://www.usajobs.gov:443/job/894388300
 Consumer Safety Officer,Food and Drug Administration,"Silver Spring, Maryland",GS,90925,118204,0696,2026-12-07,2026-12-18,https://www.usajobs.gov:443/job/895286600
 Physician (Technical Project Lead Coordinator),Food and Drug Administration,"Silver Spring, Maryland",GP,172774,205012,0602,2026-11-30,2026-12-18,https://www.usajobs.gov:443/job/894383600
 Nurse Practitioner,Health Resources and Services Administration,"Rockville, Maryland",GS,143913,187093,0610,2026-12-09,2026-12-22,https://www.usajobs.gov:443/job/895705000
-Accounting Technician,Indian Health Service,"Red Lake, Minnesota",GS,50460,65599,0525,2026-12-01,2026-12-15,https://www.usajobs.gov:443/job/891197900
 Acquisition Program Support Specialist,Indian Health Service,"Anchorage, Alaska",GS,106437,138370,0301,2026-11-27,2026-12-30,https://www.usajobs.gov:443/job/894457200
 Acquisition Program Support Specialist,Indian Health Service,"Warm Springs, Oregon",GS,74678,104610,0301,2026-11-13,2026-12-31,https://www.usajobs.gov:443/job/892909500
 Administrative Support Assistant,Indian Health Service,"Kayenta, Arizona",GS,50460,65599,0303,2026-10-22,2026-12-28,https://www.usajobs.gov:443/job/889957600
@@ -36,11 +41,9 @@ Advanced Practice Nurse (Midwife),Indian Health Service,"Kyle, South Dakota",GS,
 Advanced Practice Nurse (Nurse Practitioner),Indian Health Service,"Camp Verde, Arizona",GS,110727,164017,0610,2026-10-01,2026-12-31,https://www.usajobs.gov:443/job/887064300
 Advanced Practice Nurse (Nurse Practitioner),Indian Health Service,"Kyle, South Dakota",GS,117383,164017,0610,2026-11-04,2027-09-30,https://www.usajobs.gov:443/job/891848100
 Advanced Practice Nurse (Psychiatric),Indian Health Service,"Camp Verde, Arizona",GS,110727,164017,0610,2026-10-01,2026-12-31,https://www.usajobs.gov:443/job/887064000
-Audiologist,Indian Health Service,"Chinle, Arizona",GS,74678,116362,0665,2026-11-02,2026-12-15,https://www.usajobs.gov:443/job/891269300
 Audiologist,Indian Health Service,"Phoenix, Arizona",GS,93629,121720,0665,2026-11-20,2026-12-18,https://www.usajobs.gov:443/job/893837800
 Audiologist,Indian Health Service,"Whiteriver, Arizona",GS,74678,116362,0665,2026-11-20,2026-12-18,https://www.usajobs.gov:443/job/893861200
 Audiologist,Indian Health Service,"Whiteriver, Arizona",GS,74678,116362,0665,2026-11-20,2026-12-18,https://www.usajobs.gov:443/job/893861900
-Billing Technician,Indian Health Service,"Lame Deer, Montana",GS,40736,59031,0503,2026-11-24,2026-12-15,https://www.usajobs.gov:443/job/873168200
 Billing Technician,Indian Health Service,"Toppenish, Washington",GS,40736,52957,0503,2026-11-04,2026-12-31,https://www.usajobs.gov:443/job/891727000
 Biomedical Equipment Support Specialist,Indian Health Service,"Duluth, Minnesota",GS,74678,97087,1601,2026-12-02,2026-12-16,https://www.usajobs.gov:443/job/887918900
 Biomedical Equipment Support Specialist,Indian Health Service,"Duluth, Minnesota",GS,74678,97087,1601,2026-12-02,2026-12-16,https://www.usajobs.gov:443/job/887927400
@@ -49,17 +52,21 @@ Certified Nurse Midwife,Indian Health Service,"Chinle, Arizona",GS,110727,164017
 Clinical Laboratory Scientist,Indian Health Service,"Camp Verde, Arizona",GS,72849,140165,0644,2026-10-01,2026-12-31,https://www.usajobs.gov:443/job/887272700
 Clinical Laboratory Scientist,Indian Health Service,"Camp Verde, Arizona",GS,72849,140165,0644,2026-10-01,2026-12-31,https://www.usajobs.gov:443/job/887272800
 Clinical Psychologist,Indian Health Service,"Fort Yates, North Dakota",GS,122749,159575,0180,2026-11-19,2026-12-31,https://www.usajobs.gov:443/job/893626400
+Community Health Dental Hygienist,Indian Health Service,"Dulce, New Mexico",GS,84371,100193,0682,2026-12-09,2026-12-31,https://www.usajobs.gov:443/job/895943500
+Community Health Dental Hygienist,Indian Health Service,"Dulce, New Mexico",GS,84371,100193,0682,2026-12-09,2026-12-31,https://www.usajobs.gov:443/job/895951100
 Community Health Dental Hygienist,Indian Health Service,"Mashpee, Massachusetts",GS,84371,100193,0682,2026-11-04,2026-12-31,https://www.usajobs.gov:443/job/891924100
 Community Health Dental Hygienist,Indian Health Service,"Red Lake, Minnesota",GS,84371,100193,0682,2026-12-14,2027-03-31,https://www.usajobs.gov:443/job/890241900
 Community Health Technician,Indian Health Service,"Crow Agency, Montana",GS,37193,47334,0102,2026-12-09,2027-03-09,https://www.usajobs.gov:443/job/889654500
 Contact Representative (Benefits Coordinator),Indian Health Service,"Camp Verde, Arizona",GS,45409,72644,0962,2026-10-07,2026-12-31,https://www.usajobs.gov:443/job/888011100
 Contact Representative (PRC),Indian Health Service,"Camp Verde, Arizona",GS,45409,72644,0962,2026-10-01,2026-12-31,https://www.usajobs.gov:443/job/887273100
-Creative Arts Therapist,Indian Health Service,"Salem, Oregon",GS,80465,104610,0638,2026-12-01,2026-12-15,https://www.usajobs.gov:443/job/894729500
+Cook,Indian Health Service,"Fort Yates, North Dakota",WG,28,32.67,7404,2026-12-09,2026-12-31,https://www.usajobs.gov:443/job/895955300
 Custodial Worker,Indian Health Service,"Dulce, New Mexico",WG,18.3,21.35,3566,2026-10-22,2026-12-31,https://www.usajobs.gov:443/job/889963400
 Custodial Worker,Indian Health Service,"Dulce, New Mexico",WG,18.3,21.35,3566,2026-11-18,2026-12-31,https://www.usajobs.gov:443/job/893295200
+Custodial Worker,Indian Health Service,"Eagle Butte, South Dakota",WG,17.78,20.75,3566,2026-12-09,2026-12-27,https://www.usajobs.gov:443/job/896000500
 Custodial Worker,Indian Health Service,"Lawrence, Kansas",WG,21.18,24.71,3566,2026-11-10,2026-12-31,https://www.usajobs.gov:443/job/892530700
 Custodial Worker (Housekeeping Aid),Indian Health Service,"Acoma, New Mexico",WG,18.3,21.35,3566,2026-12-04,2026-12-21,https://www.usajobs.gov:443/job/895308800
 Custodial Worker (Housekeeping Aid),Indian Health Service,"Acoma, New Mexico",WG,18.3,21.35,3566,2026-12-04,2026-12-21,https://www.usajobs.gov:443/job/895314000
+DENTAL ASSISTANT (EF),Indian Health Service,"Fort Yates, North Dakota",GS,47675,68078,0681,2026-12-09,2026-12-31,https://www.usajobs.gov:443/job/895930400
 Dental Assistant,Indian Health Service,"Camp Verde, Arizona",GS,38090,56610,0681,2026-10-05,2026-12-31,https://www.usajobs.gov:443/job/887524900
 Dental Assistant,Indian Health Service,"Camp Verde, Arizona",GS,38090,56610,0681,2026-10-05,2026-12-31,https://www.usajobs.gov:443/job/887530700
 Dental Assistant (EF),Indian Health Service,"Salem, Oregon",GS,47675,68078,0681,2026-12-02,2026-12-31,https://www.usajobs.gov:443/job/894897200
@@ -83,10 +90,10 @@ Environmental Engineer,Indian Health Service,"Casa Grande, Arizona",GS,56039,902
 Environmental Engineer,Indian Health Service,"Casa Grande, Arizona",GS,56039,90223,0819,2026-11-14,2026-12-21,https://www.usajobs.gov:443/job/892882000
 Environmental Engineer,Indian Health Service,"Casa Grande, Arizona",GS,68549,104194,0819,2026-11-14,2026-12-21,https://www.usajobs.gov:443/job/892882300
 Environmental Engineer,Indian Health Service,"Casa Grande, Arizona",GS,68549,104194,0819,2026-11-14,2026-12-21,https://www.usajobs.gov:443/job/892882900
+Environmental Health Specialist,Indian Health Service,"Mount Pleasant, Michigan",GS,40736,80243,0601,2026-12-09,2026-12-23,https://www.usajobs.gov:443/job/895970600
 Equipment Specialist,Indian Health Service,"Belcourt, North Dakota",GS,74678,97087,1670,2026-10-26,2026-12-31,https://www.usajobs.gov:443/job/890264900
 Equipment Specialist,Indian Health Service,"Belcourt, North Dakota",GS,40736,80243,1670,2026-10-26,2026-12-31,https://www.usajobs.gov:443/job/890266200
 Financial Manager,Indian Health Service,"Phoenix, Arizona",GS,131568,171043,0505,2026-12-04,2026-12-17,https://www.usajobs.gov:443/job/895439200
-Food Service Worker,Indian Health Service,"Gallup, New Mexico",WG,20.03,23.39,7408,2026-09-16,2026-12-15,https://www.usajobs.gov:443/job/880285500
 General Engineer,Indian Health Service,"Bemidji, Minnesota",GS,104754,136183,0801,2026-12-02,2026-12-16,https://www.usajobs.gov:443/job/889957500
 General Engineer,Indian Health Service,"Whiteriver, Arizona",GS,89508,116362,0801,2026-11-24,2026-12-16,https://www.usajobs.gov:443/job/894241300
 Health Aid,Indian Health Service,"Lame Deer, Montana",GS,32435,42170,0640,2026-12-08,2026-12-29,https://www.usajobs.gov:443/job/885072000
@@ -112,15 +119,13 @@ Lead Nurse,Indian Health Service,"Kayenta, Arizona",GS,98244,127725,0610,2026-10
 Licensed Practical Nurse,Indian Health Service,"Davis, California",GS,46655,73625,0620,2026-10-15,2026-12-31,https://www.usajobs.gov:443/job/888977200
 Maintenance Mechanic,Indian Health Service,"Lame Deer, Montana",WG,30.39,35.45,4749,2026-12-08,2026-12-22,https://www.usajobs.gov:443/job/891325900
 Maintenance Mechanic Supervisor,Indian Health Service,"Albuquerque, New Mexico",WS,47.73,51.03,4749,2026-12-04,2026-12-24,https://www.usajobs.gov:443/job/895211400
-Maintenance Mechanic Supervisor,Indian Health Service,"Whiteriver, Arizona",WS,41.36,48.22,4749,2026-11-24,2026-12-15,https://www.usajobs.gov:443/job/894051500
 Maintenance Worker Helper,Indian Health Service,"Fort Duchesne, Utah",WG,21.45,24.99,4749,2026-12-08,2026-12-29,https://www.usajobs.gov:443/job/895833700
 Medical Instrument Technician (Ultrasound),Indian Health Service,"Kayenta, Arizona",GS,78386,101897,0649,2026-11-17,2026-12-31,https://www.usajobs.gov:443/job/890546800
-Medical Laboratory Aid GS-3,Indian Health Service,"Gallup, New Mexico",GS,36464,44780,0645,2026-09-16,2026-12-15,https://www.usajobs.gov:443/job/879839300
 Medical Records Administration Specialist,Indian Health Service,"Poplar, Montana",GS,74678,97087,0669,2026-12-04,2026-12-17,https://www.usajobs.gov:443/job/895364400
+Medical Records Administrator,Indian Health Service,"Anchorage, Alaska",GS,111338,144741,0669,2026-12-08,2026-12-29,https://www.usajobs.gov:443/job/895844100
 Medical Records Administrator,Indian Health Service,"Chinle, Arizona",GS,89508,116362,0669,2026-12-07,2026-12-18,https://www.usajobs.gov:443/job/895435600
 Medical Records Technician,Indian Health Service,"Browning, Montana",GS,37193,47334,0675,2026-11-20,2026-12-21,https://www.usajobs.gov:443/job/893834700
 Medical Records Technician,Indian Health Service,"Browning, Montana",GS,40736,59031,0675,2026-11-20,2026-12-21,https://www.usajobs.gov:443/job/893856400
-Medical Records Technician,Indian Health Service,"Pawnee, Oklahoma",GS,37193,59031,0675,2026-12-01,2026-12-15,https://www.usajobs.gov:443/job/894671000
 Medical Records Technician (Coder),Indian Health Service,"Warm Springs, Oregon",GS,40736,65599,0675,2026-11-04,2026-12-31,https://www.usajobs.gov:443/job/891726800
 Medical Supply Technician,Indian Health Service,"Kayenta, Arizona",GS,45409,59301,0622,2026-12-02,2026-12-31,https://www.usajobs.gov:443/job/895002600
 Medical Supply Technician,Indian Health Service,"Kayenta, Arizona",GS,45409,59301,0622,2026-12-02,2026-12-31,https://www.usajobs.gov:443/job/895003200
@@ -133,20 +138,18 @@ Medical Support Assistant,Indian Health Service,"Fort Hall, Idaho",GS,40736,6360
 Medical Support Assistant,Indian Health Service,"Gallup, New Mexico",GS,36804,53531,0679,2026-12-04,2026-12-18,https://www.usajobs.gov:443/job/895405500
 Medical Support Assistant,Indian Health Service,"Phoenix, Arizona",GS,42611,61749,0679,2026-12-09,2026-12-31,https://www.usajobs.gov:443/job/887283100
 Medical Support Assistant,Indian Health Service,"Shiprock, New Mexico",GS,37193,52957,0679,2026-12-08,2026-12-22,https://www.usajobs.gov:443/job/895840500
-Medical Support Assistant,Indian Health Service,"Towaoc, Colorado",GS,40736,59671,0679,2026-11-24,2026-12-15,https://www.usajobs.gov:443/job/894233900
-Medical Support Assistant,Indian Health Service,"Tsaile, Arizona",GS,36464,59031,0679,2026-12-02,2026-12-15,https://www.usajobs.gov:443/job/894874800
+Medical Support Assistant,Indian Health Service,"Wagner, South Dakota",GS,52938,68819,0679,2026-12-09,2026-12-23,https://www.usajobs.gov:443/job/895992200
 Medical Support Assistant (Patient Registration),Indian Health Service,"Fort Yates, North Dakota",GS,37193,59031,0679,2026-12-08,2026-12-31,https://www.usajobs.gov:443/job/887341400
 Medical Support Assistant (Patient Registration),Indian Health Service,"Lame Deer, Montana",GS,40736,59031,0679,2026-12-08,2026-12-29,https://www.usajobs.gov:443/job/891288900
 Medical Support Assistant (Patient Registration),Indian Health Service,"Mashpee, Massachusetts",GS,40736,66857,0679,2026-11-10,2026-12-31,https://www.usajobs.gov:443/job/892517400
+Medical Support Assistant (Patient Registration),Indian Health Service,"Rosebud, South Dakota",GS,37193,59031,0679,2026-12-09,2026-12-23,https://www.usajobs.gov:443/job/895999200
 Medical Technician,Indian Health Service,"Red Lake, Minnesota",GS,37193,65599,0645,2026-10-22,2026-12-31,https://www.usajobs.gov:443/job/889949700
 Medical Technician,Indian Health Service,"Red Lake, Minnesota",GS,45409,65599,0645,2026-10-22,2026-12-31,https://www.usajobs.gov:443/job/889951700
 Motor Vehicle Operator,Indian Health Service,"Fort Yates, North Dakota",WG,25.32,29.55,5703,2026-11-23,2026-12-31,https://www.usajobs.gov:443/job/893924000
-Motor Vehicle Operator Supervisor,Indian Health Service,"Poplar, Montana",WS,37.66,43.94,5703,2026-12-02,2026-12-15,https://www.usajobs.gov:443/job/893619200
 Nurse (Case Management),Indian Health Service,"Fort Thompson, South Dakota",GS,98244,127725,0610,2026-12-02,2026-12-23,https://www.usajobs.gov:443/job/886271600
 Nurse (Case Management),Indian Health Service,"Fort Yates, North Dakota",GS,84363,127725,0610,2026-11-16,2026-12-31,https://www.usajobs.gov:443/job/893085700
 Nurse (Clinical Accountability and Metrics),Indian Health Service,"Kayenta, Arizona",GS,98244,127725,0610,2026-10-16,2026-12-31,https://www.usajobs.gov:443/job/889097700
 Nurse (Diabetes Educator),Indian Health Service,"Fort Yates, North Dakota",GS,98244,127725,0610,2026-11-16,2026-12-31,https://www.usajobs.gov:443/job/893090800
-Nurse (Educator),Indian Health Service,"Polacca, Arizona",GS,98244,127725,0610,2026-11-24,2026-12-15,https://www.usajobs.gov:443/job/894051700
 Nurse (ICU),Indian Health Service,"Gallup, New Mexico",GS,79746,127725,0610,2026-11-20,2026-12-31,https://www.usajobs.gov:443/job/893697200
 Nurse (ICU),Indian Health Service,"Shiprock, New Mexico",GS,84363,127725,0610,2026-12-01,2026-12-31,https://www.usajobs.gov:443/job/894787500
 Nurse (Outpatient),Indian Health Service,"Camp Verde, Arizona",GS,73426,109678,0610,2026-10-01,2026-12-31,https://www.usajobs.gov:443/job/887063600
@@ -155,8 +158,6 @@ Nurse (Pediatrics In-Patient Unit),Indian Health Service,"Gallup, New Mexico",GS
 Nurse (QAPI),Indian Health Service,"Lower Brule, South Dakota",GS,98244,127725,0610,2026-10-28,2026-12-31,https://www.usajobs.gov:443/job/873825500
 Nurse (Specialty Departments),Indian Health Service,"Chinle, Arizona",GS,84363,127725,0610,2026-10-01,2026-12-31,https://www.usajobs.gov:443/job/887062700
 Nurse (Specialty Departments),Indian Health Service,"Chinle, Arizona",GS,73426,103672,0610,2026-10-01,2026-12-31,https://www.usajobs.gov:443/job/887063000
-Nurse (Utilization Review Coordinator),Indian Health Service,"Shiprock, New Mexico",GS,107048,139166,0610,2026-12-02,2026-12-15,https://www.usajobs.gov:443/job/894787200
-Nurse Case Management (PRC),Indian Health Service,"Red Lake, Minnesota",GS,98244,127725,0610,2026-12-01,2026-12-15,https://www.usajobs.gov:443/job/894656100
 Nursing Assistant,Indian Health Service,"Fort Yates, North Dakota",GS,36464,44780,0621,2026-11-09,2026-12-31,https://www.usajobs.gov:443/job/892245500
 Nursing Assistant,Indian Health Service,"Fort Yates, North Dakota",GS,37193,52957,0621,2026-11-09,2026-12-31,https://www.usajobs.gov:443/job/892248700
 Nursing Assistant,Indian Health Service,"Gallup, New Mexico",GS,36464,47848,0621,2026-11-03,2026-12-31,https://www.usajobs.gov:443/job/891431300
@@ -170,6 +171,7 @@ Pharmacist (Resident) PGY1,Indian Health Service,"Anchorage, Alaska",GS,102081,1
 Pharmacist (Resident) PGY1 PGY2,Indian Health Service,"Phoenix, Arizona",GS,102081,102081,0660,2026-11-19,2027-01-02,https://www.usajobs.gov:443/job/893490700
 Pharmacy Aid,Indian Health Service,"Belcourt, North Dakota",GS,40629,57638,0661,2026-10-23,2026-12-31,https://www.usajobs.gov:443/job/890160100
 Pharmacy Aid,Indian Health Service,"Warm Springs, Oregon",GS,40629,57638,0661,2026-10-30,2026-12-31,https://www.usajobs.gov:443/job/891150500
+Physical Therapist,Indian Health Service,"Crow Agency, Montana",GS,74678,116362,0633,2026-12-09,2026-12-21,https://www.usajobs.gov:443/job/895892800
 Physician (Internal Medicine) Nocturnist,Indian Health Service,"Gallup, New Mexico",GS,123077,315000,0602,2026-12-07,2026-12-25,https://www.usajobs.gov:443/job/895586700
 Physician (Multiple Specialties),Indian Health Service,"Camp Verde, Arizona",GS,200000,400000,0602,2026-10-01,2026-12-31,https://www.usajobs.gov:443/job/886525500
 Physician Assistant,Indian Health Service,"Camp Verde, Arizona",GS,110727,164017,0603,2026-10-01,2026-12-31,https://www.usajobs.gov:443/job/887239000
@@ -185,9 +187,6 @@ Security Guard,Indian Health Service,"Cass Lake, Minnesota",GS,36464,47334,0085,
 Security Guard,Indian Health Service,"Inscription House, Arizona",GS,37193,47334,0085,2026-11-23,2026-12-16,https://www.usajobs.gov:443/job/894042900
 Security Guard,Indian Health Service,"Lawton, Oklahoma",GS,37193,47334,0085,2026-12-04,2026-12-31,https://www.usajobs.gov:443/job/895391100
 Social Services Assistant,Indian Health Service,"Fort Thompson, South Dakota",GS,37193,47334,0186,2026-11-23,2026-12-18,https://www.usajobs.gov:443/job/893977300
-Social Services Assistant,Indian Health Service,"Fort Thompson, South Dakota",GS,40736,59301,0186,2026-11-23,2026-12-15,https://www.usajobs.gov:443/job/893977500
-Social Services Assistant,Indian Health Service,"Mobridge, South Dakota",GS,37193,47334,0186,2026-11-23,2026-12-15,https://www.usajobs.gov:443/job/893967100
-Social Services Assistant,Indian Health Service,"Mobridge, South Dakota",GS,40736,59031,0186,2026-11-23,2026-12-15,https://www.usajobs.gov:443/job/893967900
 Social Worker,Indian Health Service,"Gallup, New Mexico",GS,80382,104502,0185,2026-12-07,2026-12-28,https://www.usajobs.gov:443/job/895556400
 Social Worker,Indian Health Service,"Kayenta, Arizona",GS,80382,104502,0185,2026-11-20,2026-12-31,https://www.usajobs.gov:443/job/893759700
 Social Worker,Indian Health Service,"Red Lake, Minnesota",GS,80382,104502,0185,2026-11-27,2026-12-18,https://www.usajobs.gov:443/job/894425200
@@ -196,8 +195,6 @@ Social Worker (Open Until Filled),Indian Health Service,"Peach Springs, Arizona"
 Social Worker-ESEP/MP,Indian Health Service,"Fort Thompson, South Dakota",GS,65381,104502,0185,2026-12-09,2026-12-30,https://www.usajobs.gov:443/job/892212800
 Substance Abuse Counselor,Indian Health Service,"Wakpala, South Dakota",GS,50460,80243,0101,2026-12-15,2027-01-15,https://www.usajobs.gov:443/job/892053500
 Supervisory Clinical Laboratory Scientist,Indian Health Service,"Crownpoint, New Mexico",GS,123870,161034,0644,2026-11-25,2026-12-24,https://www.usajobs.gov:443/job/894379000
-Supervisory Clinical Laboratory Scientist,Indian Health Service,"Lame Deer, Montana",GS,123870,161034,0644,2026-11-24,2026-12-15,https://www.usajobs.gov:443/job/894121700
-Supervisory Clinical Laboratory Scientist,Indian Health Service,"Lame Deer, Montana",GS,123870,161034,0644,2026-11-24,2026-12-15,https://www.usajobs.gov:443/job/894122500
 Supervisory Clinical Psychologist,Indian Health Service,"Shiprock, New Mexico",GS,145052,188573,0180,2026-10-28,2026-12-31,https://www.usajobs.gov:443/job/890715700
 Supervisory Clinical Psychologist,Indian Health Service,"Shiprock, New Mexico",GS,145052,188573,0180,2026-10-28,2026-12-31,https://www.usajobs.gov:443/job/890716100
 Supervisory Dental Assistant,Indian Health Service,"Red Lake, Minnesota",GS,56469,73411,0681,2026-12-04,2026-12-21,https://www.usajobs.gov:443/job/895441800
@@ -213,25 +210,24 @@ Supervisory Medical Records Technician,Indian Health Service,"Gallup, New Mexico
 Supervisory Nurse,Indian Health Service,"Cherokee, North Carolina",GS,98244,127725,0610,2026-12-02,2026-12-30,https://www.usajobs.gov:443/job/894981600
 Supervisory Nurse,Indian Health Service,"Mashpee, Massachusetts",GS,98244,127725,0610,2026-11-30,2026-12-31,https://www.usajobs.gov:443/job/894623600
 Supervisory Nurse (Community Health),Indian Health Service,"Shiprock, New Mexico",GS,107048,139166,0610,2026-12-07,2026-12-18,https://www.usajobs.gov:443/job/895534300
+Supervisory Nurse (OB),Indian Health Service,"Pine Ridge, South Dakota",GS,107048,139166,0610,2026-12-10,2026-12-23,https://www.usajobs.gov:443/job/895991100
 Supervisory Nurse (OB/GYN),Indian Health Service,"Zuni, New Mexico",GS,107048,139166,0610,2026-10-23,2026-12-31,https://www.usajobs.gov:443/job/889972000
-Supervisory Nurse (Outpatient),Indian Health Service,"Red Lake, Minnesota",GS,98244,127725,0610,2026-11-24,2026-12-15,https://www.usajobs.gov:443/job/894082900
+Supervisory Nurse (Outpatient),Indian Health Service,"Fort Yates, North Dakota",GS,98244,127725,0610,2026-12-09,2026-12-31,https://www.usajobs.gov:443/job/895933000
 Supervisory Nurse Consultant,Indian Health Service,"Anchorage, Alaska",GS,118203,152665,0610,2026-11-25,2026-12-23,https://www.usajobs.gov:443/job/894316000
-Supervisory Optometrist,Indian Health Service,"Lame Deer, Montana",GS,142986,185885,0662,2026-11-24,2026-12-15,https://www.usajobs.gov:443/job/894123400
-Supervisory Optometrist,Indian Health Service,"Lame Deer, Montana",GS,142986,185885,0662,2026-11-24,2026-12-15,https://www.usajobs.gov:443/job/894124100
+Supervisory Pharmacist (Clinical),Indian Health Service,"Fort Yates, North Dakota",GS,135340,175945,0660,2026-12-09,2026-12-31,https://www.usajobs.gov:443/job/895934100
 Supervisory Pharmacist (Clinical),Indian Health Service,"Pine Ridge, South Dakota",GS,143662,186762,0660,2026-10-26,2026-12-18,https://www.usajobs.gov:443/job/881583800
 Supervisory Physical Therapist,Indian Health Service,"Lame Deer, Montana",GS,89508,116362,0633,2026-12-01,2026-12-22,https://www.usajobs.gov:443/job/894675400
 Supervisory Physical Therapist - ESEP/MP,Indian Health Service,"Lame Deer, Montana",GS,89508,116362,0633,2026-12-01,2026-12-22,https://www.usajobs.gov:443/job/894675900
 Supervisory Physician,Indian Health Service,"Anchorage, Alaska",GS,220000,400000,0602,2026-12-14,2026-12-29,https://www.usajobs.gov:443/job/893555900
+Supervisory Physician (Administration),Indian Health Service,"Crow Agency, Montana",GS,200000,350000,0602,2026-12-16,2026-12-31,https://www.usajobs.gov:443/job/892841700
 Supervisory Physician (Administration),Indian Health Service,"Red Lake, Minnesota",GS,200000,400000,0602,2026-12-03,2026-12-24,https://www.usajobs.gov:443/job/895180200
 Supervisory Physician (Chief Medical Officer),Indian Health Service,"Parker, Arizona",GP,200000,400000,0602,2026-11-25,2026-12-31,https://www.usajobs.gov:443/job/894386100
 Supervisory Physician (General Surgery),Indian Health Service,"Phoenix, Arizona",GS,200000,400000,0602,2026-12-07,2026-12-24,https://www.usajobs.gov:443/job/895638500
-Supply Technician,Indian Health Service,"Red Lake, Minnesota",GS,40736,65599,2005,2026-11-24,2026-12-15,https://www.usajobs.gov:443/job/890307800
 Teacher,Indian Health Service,"Cherokee, North Carolina",GS,74678,97087,1710,2026-12-01,2026-12-30,https://www.usajobs.gov:443/job/894695600
-Telephone Operator,Indian Health Service,"Towaoc, Colorado",GS,36464,44780,0382,2026-11-24,2026-12-15,https://www.usajobs.gov:443/job/894212300
 Traditional Healer Counselor,Indian Health Service,"Gallup, New Mexico",GS,62392,81114,0101,2026-12-04,2026-12-28,https://www.usajobs.gov:443/job/895438500
+Voucher Examiner,Indian Health Service,"Winterhaven, California",GS,58827,76476,0540,2026-12-09,2026-12-19,https://www.usajobs.gov:443/job/895843200
 X-Ray Technologist,Indian Health Service,"Camp Verde, Arizona",GS,54307,84398,0647,2026-10-01,2026-12-31,https://www.usajobs.gov:443/job/887273300
 X-Ray Technologist (CT),Indian Health Service,"Camp Verde, Arizona",GS,64924,93227,0647,2026-10-01,2026-12-31,https://www.usajobs.gov:443/job/887137000
-Administrative Officer,National Institutes of Health,"Baltimore, Maryland",GS,77983,158322,0341,2026-12-14,2026-12-18,https://www.usajobs.gov:443/job/895646200
 Administrative Officer,National Institutes of Health,"Salt Lake City, Utah",GS,74678,172980,0341,2026-12-14,2026-12-18,https://www.usajobs.gov:443/job/895655800
 Engineer,National Institutes of Health,"Montgomery County, Maryland",GS,143913,187093,0801,2026-12-14,2026-12-23,https://www.usajobs.gov:443/job/895654700
 Engineering Technican,National Institutes of Health,"Montgomery County, Maryland",GS,102415,133142,0802,2026-12-09,2026-12-18,https://www.usajobs.gov:443/job/895773200
@@ -240,12 +236,16 @@ Nurse (Clinical Research),National Institutes of Health,"Bethesda, Maryland",GS,
 Nurse (Supplemental),National Institutes of Health,"Bethesda, Maryland",GS,104023,133142,0610,2026-10-08,2026-12-31,https://www.usajobs.gov:443/job/887276600
 Pharmacologist,National Institutes of Health,"Montgomery County, Maryland",GS,143913,187093,0405,2026-12-07,2026-12-16,https://www.usajobs.gov:443/job/893932800
 Pharmacologist,National Institutes of Health,"Montgomery County, Maryland",GS,143913,187093,0405,2026-12-07,2026-12-16,https://www.usajobs.gov:443/job/893969700
-Physician (Chief of Department of Bioethics),National Institutes of Health,"Montgomery County, Maryland",GP,169279,350000,0602,2026-12-01,2026-12-15,https://www.usajobs.gov:443/job/892582200
-Management and Program Analyst,Office of Inspector General,"Washington, District of Columbia",GS,143913,197200,0343,2026-12-09,2026-12-15,https://www.usajobs.gov:443/job/895705400
+Supervisory Inventory Management Specialist,National Institutes of Health,"Montgomery County, Maryland",GS,121785,158322,2010,2026-12-14,2026-12-18,https://www.usajobs.gov:443/job/895877900
+Supervisory Program Specialist,National Institutes of Health,"Salt Lake City, Utah",GS,125776,197200,0301,2026-12-10,2026-12-21,https://www.usajobs.gov:443/job/895861300
+Government Information Specialist,Office of Inspector General,"Los Angeles, California",GS,133007,190627,0306,2026-12-11,2026-12-21,https://www.usajobs.gov:443/job/895963400
 Supervisory Social Science Analyst (DRIG),Office of Inspector General,"Concord, California",GS,125776,197200,0101,2026-12-08,2026-12-21,https://www.usajobs.gov:443/job/895674200
 ATTORNEY- ADVISER (GENERAL),Office of the Secretary of Health and Human Services,"San Francisco, California",GS,63795,139684,0905,2026-10-01,2026-12-31,https://www.usajobs.gov:443/job/887097200
 Attorney Advisor,Office of the Secretary of Health and Human Services,"Phoenix, Arizona",GS,52727,68549,0905,2026-11-12,2026-12-18,https://www.usajobs.gov:443/job/892528100
 Attorney Advisor,Office of the Secretary of Health and Human Services,"Phoenix, Arizona",GS,76463,99404,0905,2026-11-12,2026-12-18,https://www.usajobs.gov:443/job/892531600
 Contract Specialist,Office of the Secretary of Health and Human Services,"Rockville, Maryland",GS,90925,118204,1102,2026-12-07,2026-12-18,https://www.usajobs.gov:443/job/895230300
 Contract Specialist,Office of the Secretary of Health and Human Services,"Rockville, Maryland",GS,70623,91815,1102,2026-12-09,2026-12-23,https://www.usajobs.gov:443/job/895534400
+Policy Coordinator,Office of the Secretary of Health and Human Services,"Washington, District of Columbia",GS,85447,111087,0301,2026-12-10,2026-12-23,https://www.usajobs.gov:443/job/895849400
+Policy Coordinator,Office of the Secretary of Health and Human Services,"Washington, District of Columbia",GS,70623,91815,0301,2026-12-10,2026-12-23,https://www.usajobs.gov:443/job/895849600
+Chief Security Officer,Program Support Center,"Washington, District of Columbia",ES,151661,228000,0080,2026-12-10,2026-12-23,https://www.usajobs.gov:443/job/895876300
 Emergency Management Specialist,Program Support Center,"Washington, District of Columbia",GS,102415,133142,0089,2026-12-14,2026-12-18,https://www.usajobs.gov:443/job/883958000
