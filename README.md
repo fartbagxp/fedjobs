@@ -172,35 +172,35 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 ## Data Stats
 
-> Last updated: **2026-12-18**
+> Last updated: **2026-12-19**
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
 | Total unique job postings tracked | **21,634** |
-| Currently active positions        | **1,220**  |
+| Currently active positions        | **1,175**  |
 
 ### Active Positions by Job Series
 
 | Series | Name                        | Active Postings |
 | ------ | --------------------------- | --------------- |
 | 0854   | Computer Engineering (0854) | 38              |
-| 1550   | Computer Science (1550)     | 45              |
-| 1560   | Data Science (1560)         | 12              |
+| 1550   | Computer Science (1550)     | 41              |
+| 1560   | Data Science (1560)         | 11              |
 | 2210   | IT Management (2210)        | 250             |
 
 ### Top Agencies (Active Postings)
 
-| Agency                             | Active Postings |
-| ---------------------------------- | --------------- |
-| Veterans Health Administration     | 240             |
-| Indian Health Service              | 204             |
-| Federal Aviation Administration    | 145             |
-| Internal Revenue Service           | 92              |
-| Department of State Headquarters   | 73              |
-| Air National Guard Units           | 25              |
-| Office of Personnel Management     | 22              |
-| U.S. Army Cyber Command            | 22              |
-| Social Security Administration     | 21              |
-| Defense Information Systems Agency | 19              |
+| Agency                           | Active Postings |
+| -------------------------------- | --------------- |
+| Veterans Health Administration   | 240             |
+| Indian Health Service            | 208             |
+| Federal Aviation Administration  | 144             |
+| Internal Revenue Service         | 84              |
+| Department of State Headquarters | 53              |
+| Air National Guard Units         | 21              |
+| Social Security Administration   | 21              |
+| Office of Personnel Management   | 18              |
+| U.S. Army Cyber Command          | 18              |
+| Naval Sea Systems Command        | 17              |
 
 <!-- STATS_END -->
