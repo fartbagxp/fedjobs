@@ -176,7 +176,7 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
-| Total unique job postings tracked | **21,738** |
+| Total unique job postings tracked | **21,764** |
 | Currently active positions        | **1,197**  |
 
 ### Active Positions by Job Series
@@ -199,8 +199,8 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 | Department of State Headquarters | 54              |
 | Social Security Administration   | 21              |
 | Air National Guard Units         | 20              |
+| Office of Personnel Management   | 19              |
 | Naval Sea Systems Command        | 19              |
 | U.S. Army Cyber Command          | 19              |
-| Office of Personnel Management   | 19              |
 
 <!-- STATS_END -->
