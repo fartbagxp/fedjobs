@@ -172,19 +172,19 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 ## Data Stats
 
-> Last updated: **2026-12-21**
+> Last updated: **2026-12-22**
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
 | Total unique job postings tracked | **21,764** |
-| Currently active positions        | **1,197**  |
+| Currently active positions        | **1,177**  |
 
 ### Active Positions by Job Series
 
 | Series | Name                        | Active Postings |
 | ------ | --------------------------- | --------------- |
-| 0854   | Computer Engineering (0854) | 38              |
-| 1550   | Computer Science (1550)     | 44              |
+| 0854   | Computer Engineering (0854) | 35              |
+| 1550   | Computer Science (1550)     | 37              |
 | 1560   | Data Science (1560)         | 14              |
 | 2210   | IT Management (2210)        | 250             |
 
@@ -193,14 +193,14 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 | Agency                           | Active Postings |
 | -------------------------------- | --------------- |
 | Veterans Health Administration   | 240             |
-| Indian Health Service            | 206             |
-| Federal Aviation Administration  | 146             |
-| Internal Revenue Service         | 86              |
-| Department of State Headquarters | 54              |
+| Indian Health Service            | 210             |
+| Federal Aviation Administration  | 150             |
+| Internal Revenue Service         | 75              |
+| Department of State Headquarters | 46              |
+| Air National Guard Units         | 22              |
 | Social Security Administration   | 21              |
-| Air National Guard Units         | 20              |
-| Office of Personnel Management   | 19              |
-| Naval Sea Systems Command        | 19              |
-| U.S. Army Cyber Command          | 19              |
+| Office of Personnel Management   | 18              |
+| U.S. Army Cyber Command          | 18              |
+| Naval Sea Systems Command        | 17              |
 
 <!-- STATS_END -->
