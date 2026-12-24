@@ -1,6 +1,7 @@
 Position Title,Agency,Location,Grade,Salary Min,Salary Max,Job Code,Opening Date,Closing Date,Job URL
 Excise Tax Auditor,Alcohol and Tobacco Tax and Trade Bureau,"Salt Lake City, Utah",GS,125776,197200,0511,2026-12-21,2027-01-04,https://www.usajobs.gov:443/job/897284000
 Regulatory Analytical Chemist,Alcohol and Tobacco Tax and Trade Bureau,"Beltsville, Maryland",GS,57736,91815,1320,2026-12-11,2026-12-28,https://www.usajobs.gov:443/job/896306900
+Security Programs and Systems Specialist,Alcohol and Tobacco Tax and Trade Bureau,"Washington, District of Columbia",GS,102415,158322,0080,2026-12-23,2026-12-31,https://www.usajobs.gov:443/job/897822100
 AI Engineer,Bureau of Engraving and Printing,"Washington, District of Columbia",GS,136736,187093,2210,2026-12-22,2027-01-04,https://www.usajobs.gov:443/job/897390100
 Contract Surveillance Representative,Bureau of Engraving and Printing,"Washington, District of Columbia",GS,70623,133142,1101,2026-12-21,2027-01-05,https://www.usajobs.gov:443/job/897471100
 Contract Surveillance Representative,Bureau of Engraving and Printing,"Washington, District of Columbia",GS,70623,133142,1101,2026-12-21,2027-01-05,https://www.usajobs.gov:443/job/897472000
@@ -12,15 +13,13 @@ IT Specialist (DATAMGMT),Bureau of the Fiscal Service,"Birmingham, Alabama",GS,8
 IT Specialist (Senior Data Architect),Bureau of the Fiscal Service,"Birmingham, Alabama",GS,125776,187093,2210,2026-12-21,2026-12-29,https://www.usajobs.gov:443/job/897317800
 Actuary (12-Month Register),Internal Revenue Service,"Anchorage, Alaska",GS,125776,197200,1510,2026-12-04,2027-09-07,https://www.usajobs.gov:443/job/895314100
 Automated Examination Systems Specialist,Internal Revenue Service,"Covington, Kentucky",GS,62729,83582,0501,2026-12-17,2027-01-04,https://www.usajobs.gov:443/job/897013100
-Automated Examinations Systems Specialist (Systems Monitoring and Inventory Coordinator),Internal Revenue Service,"Philadelphia, Pennsylvania",GS,55602,88421,0501,2026-12-18,2026-12-28,https://www.usajobs.gov:443/job/897140200
+Automated Examinations Systems Specialist (Systems Monitoring and Inventory Coordinator) - AMENDED,Internal Revenue Service,"Philadelphia, Pennsylvania",GS,55602,88421,0501,2026-12-18,2027-01-04,https://www.usajobs.gov:443/job/897140200
 Clerk,Internal Revenue Service,"Bloomington, Illinois",GS,36464,44780,0303,2026-12-10,2027-01-18,https://www.usajobs.gov:443/job/896098100
 Clerk (General Clerk),Internal Revenue Service,"Bloomington, Illinois",GS,40736,52957,0303,2026-12-10,2027-01-25,https://www.usajobs.gov:443/job/896175700
 Clerk (General Clerk),Internal Revenue Service,"Bloomington, Illinois",GS,36409,47334,0303,2026-12-10,2027-01-25,https://www.usajobs.gov:443/job/896176000
 "Clerk (General Clerk) (Seasonal)- Temp Prom/Detail NTE 1 year, MBE up to 2 years",Internal Revenue Service,"Kansas City, Missouri",GS,37003,53821,0303,2026-12-21,2027-01-08,https://www.usajobs.gov:443/job/897572400
-Computer Assistant (Scheduler/Production Controller),Internal Revenue Service,"Bloomington, Illinois",GS,40736,88510,0335,2026-12-10,2026-12-23,https://www.usajobs.gov:443/job/896166800
 Computer Assistant (Scheduler/Production Controller),Internal Revenue Service,"Bloomington, Illinois",GS,40736,65113,0335,2026-12-16,2027-01-08,https://www.usajobs.gov:443/job/896890000
 Computer Assistant (Scheduler/Production Controller),Internal Revenue Service,"Bloomington, Illinois",GS,50460,88510,0335,2026-12-16,2027-01-08,https://www.usajobs.gov:443/job/896891000
-Computer Assistant - Scheduler/Production Controller,Internal Revenue Service,"Bloomington, Illinois",GS,50460,80243,0335,2026-12-09,2026-12-23,https://www.usajobs.gov:443/job/895653700
 Computer Operator,Internal Revenue Service,"Bloomington, Illinois",GS,50460,65599,0332,2026-12-11,2027-01-15,https://www.usajobs.gov:443/job/896376500
 Computer Operator,Internal Revenue Service,"Bloomington, Illinois",GS,37193,59031,0332,2026-12-11,2027-01-15,https://www.usajobs.gov:443/job/896376600
 Computer Operator - Seasonal,Internal Revenue Service,"Bloomington, Illinois",GS,40736,65599,0332,2026-12-18,2027-01-15,https://www.usajobs.gov:443/job/897339200
@@ -29,6 +28,7 @@ Computer Operator - Seasonal,Internal Revenue Service,"Bloomington, Illinois",GS
 Computer Operator - Seasonal,Internal Revenue Service,"Bloomington, Illinois",GS,36409,47334,0332,2026-12-18,2027-01-15,https://www.usajobs.gov:443/job/897343200
 Contact Representative,Internal Revenue Service,"Fresno, California",GS,40736,77306,0962,2026-12-11,2026-12-28,https://www.usajobs.gov:443/job/896300000
 Deputy Chief Criminal Investigation,Internal Revenue Service,"Washington, District of Columbia",ES,151661,228000,1811,2026-12-17,2026-12-30,https://www.usajobs.gov:443/job/897121400
+Director Campus Collection Kansas City,Internal Revenue Service,"Covington, Kentucky",ES,151661,228000,0340,2026-12-23,2027-01-15,https://www.usajobs.gov:443/job/897801300
 Director Refundable Credits Examination Operations,Internal Revenue Service,"Fresno, California",ES,151661,228000,0340,2026-12-16,2026-12-30,https://www.usajobs.gov:443/job/896070500
 General Attorney (Tax),Internal Revenue Service,"Birmingham, Alabama",GS,89508,197200,0905,2026-12-14,2026-12-28,https://www.usajobs.gov:443/job/896599200
 General Attorney (Tax) - P&A,Internal Revenue Service,"Washington, District of Columbia",GS,102415,187093,0905,2026-12-21,2027-01-05,https://www.usajobs.gov:443/job/897474400
@@ -38,15 +38,13 @@ IT Specialist 6 month Register-Direct Hire,Internal Revenue Service,"Anchorage, 
 Inventory Management Specialist,Internal Revenue Service,"Bloomington, Illinois",GS,40736,80243,2010,2026-12-07,2027-01-15,https://www.usajobs.gov:443/job/895399400
 "Laborer - (Intermittent Not to Exceed 1,040 hours per year)",Internal Revenue Service,"Bloomington, Illinois",WG,18.36,21.43,3502,2026-12-07,2027-01-15,https://www.usajobs.gov:443/job/895371600
 Laborer - TERM Seasonal NTE 8-10 Months MBE (Intermittent),Internal Revenue Service,"Bloomington, Illinois",WG,17.2,20.06,3502,2026-12-07,2027-01-15,https://www.usajobs.gov:443/job/895166400
-Lead Clerk,Internal Revenue Service,"Ogden, Utah",GS,45409,59031,0303,2026-12-16,2026-12-23,https://www.usajobs.gov:443/job/896902300
 Lead Printing Services Assistant,Internal Revenue Service,"Bloomington, Illinois",GS,45409,59031,1603,2026-12-15,2027-01-15,https://www.usajobs.gov:443/job/896693800
 Lead Tax Examining Technician,Internal Revenue Service,"Austin, Texas",GS,57453,74686,0592,2026-12-18,2026-12-24,https://www.usajobs.gov:443/job/897258500
 Lead Tax Examining Technician,Internal Revenue Service,"Memphis, Tennessee",GS,50460,65599,0592,2026-12-23,2027-01-08,https://www.usajobs.gov:443/job/897768600
-"Lead Tax Examining Technician (Seasonal)- Temp Prom/Detail NTE 1 year, MBE up to 2 years",Internal Revenue Service,"Kansas City, Missouri",GS,24.57,32.32,0592,2026-12-17,2026-12-23,https://www.usajobs.gov:443/job/896971300
 "Lead Tax Examining Technician - Temp Prom/Detail NTE 1 Year, MBE up to 1 Year, Seasonal",Internal Revenue Service,"Austin, Texas",GS,27.53,35.79,0592,2026-12-18,2026-12-28,https://www.usajobs.gov:443/job/897350800
 Lead Tax Examining Technician Seasonal 6-8 months,Internal Revenue Service,"Ogden, Utah",GS,24.18,31.43,0592,2026-12-21,2027-01-08,https://www.usajobs.gov:443/job/897518500
-Management & Program Analyst,Internal Revenue Service,"Charlotte Amalie, Virgin Islands",GS,125776,197200,0343,2026-12-17,2026-12-23,https://www.usajobs.gov:443/job/897032500
 Management and Program Analyst,Internal Revenue Service,"Fresno, California",GS,106437,172980,0343,2026-12-18,2026-12-28,https://www.usajobs.gov:443/job/897185700
+Management and Program Analyst,Internal Revenue Service,"Fresno, California",GS,125776,197200,0343,2026-12-23,2027-01-08,https://www.usajobs.gov:443/job/897828700
 Management and Program Clerk  (Office Automation),Internal Revenue Service,"Kansas City, Missouri",GS,37193,60690,0344,2026-12-18,2026-12-28,https://www.usajobs.gov:443/job/897249700
 Materials Handler (Forklift Operator)- Intermittent,Internal Revenue Service,"Bloomington, Illinois",WG,21.69,25.25,6907,2026-12-22,2027-01-25,https://www.usajobs.gov:443/job/897618900
 Materials Handler (Forklift Operator)-Intermittent,Internal Revenue Service,"Bloomington, Illinois",WG,21.69,25.25,6907,2026-12-22,2027-01-25,https://www.usajobs.gov:443/job/897619100
@@ -54,14 +52,14 @@ Physical Security Specialist (Senior Technical Advisor),Internal Revenue Service
 Print Services Assistant,Internal Revenue Service,"Bloomington, Illinois",GS,40736,52957,1603,2026-12-16,2027-01-15,https://www.usajobs.gov:443/job/896878300
 Program Analyst (Senior Program Analyst),Internal Revenue Service,"Washington, District of Columbia",GS,133007,187093,0343,2026-12-22,2027-01-08,https://www.usajobs.gov:443/job/897606500
 Program Evaluation and Audit Analyst,Internal Revenue Service,"Charlotte Amalie, Virgin Islands",GS,106437,172980,0301,2026-12-22,2026-12-30,https://www.usajobs.gov:443/job/897531200
-Program Manager,Internal Revenue Service,"Kansas City, Missouri",IR,74678,142259,0340,2026-12-17,2026-12-23,https://www.usajobs.gov:443/job/897175000
 "Program Manager (Department Manager) (Seasonal) - Temp NTE 1 Year, May Be Extended up to 1 More Year",Internal Revenue Service,"Kansas City, Missouri",IR,36.37,68.16,0340,2026-12-23,2027-01-08,https://www.usajobs.gov:443/job/897720500
 Program Manager (Operations Manager) - MSP,Internal Revenue Service,"Kansas City, Missouri",IR,127829,195469,0340,2026-12-18,2026-12-28,https://www.usajobs.gov:443/job/897243100
-Public Affairs Specialist (Communications Specialist),Internal Revenue Service,"Chamblee, Georgia",GS,50460,102669,1035,2026-12-17,2026-12-23,https://www.usajobs.gov:443/job/897038000
+Public Affairs Specialist (Communications Analyst),Internal Revenue Service,"Fresno, California",GS,106437,172980,1035,2026-12-23,2027-01-08,https://www.usajobs.gov:443/job/897849400
 Resource Director Taxpayer Services & Online Accounts,Internal Revenue Service,"Washington, District of Columbia",ES,151661,228000,0340,2026-12-16,2026-12-29,https://www.usajobs.gov:443/job/896692200
-Secretary (OA),Internal Revenue Service,"Kansas City, Missouri",GS,56794,81553,0318,2026-12-17,2026-12-23,https://www.usajobs.gov:443/job/896987400
 Senior Advisor to the Chief Tax Compliance Officer,Internal Revenue Service,"Anchorage, Alaska",SL,151661,209600,0512,2026-12-21,2027-01-04,https://www.usajobs.gov:443/job/897430200
 Senior Advisor to the Commissioner - SB/SE,Internal Revenue Service,"Charlotte Amalie, Virgin Islands",SL,151661,209600,0343,2026-12-14,2027-01-13,https://www.usajobs.gov:443/job/896480000
+Senior Advisor to the LBI Commissioner,Internal Revenue Service,"Washington, District of Columbia",SL,151661,209600,0301,2026-12-23,2027-01-05,https://www.usajobs.gov:443/job/897823300
+Sign Language Interpreter,Internal Revenue Service,"Philadelphia, Pennsylvania",GS,74678,106982,1040,2026-12-23,2027-01-08,https://www.usajobs.gov:443/job/897883500
 Special Agent in Charge,Internal Revenue Service,"Phoenix, Arizona",ES,151661,228000,1811,2026-12-22,2027-01-18,https://www.usajobs.gov:443/job/897749100
 "Supervisory Clerk - NTE 1 year, MBE up to 2 years, MBMP",Internal Revenue Service,"Ogden, Utah",IR,50460,65599,0303,2026-12-21,2027-01-08,https://www.usajobs.gov:443/job/897136900
 Supervisory Customer Service Representative (Bilingual-Spanish),Internal Revenue Service,"Fresno, California",IR,75055,97577,0962,2026-12-14,2026-12-28,https://www.usajobs.gov:443/job/896481400
@@ -70,14 +68,13 @@ Supervisory Personnel Security Specialist (Adjudications Supervisor),Internal Re
 Supervisory Physical Security Specialist (Security Section Chief),Internal Revenue Service,"Birmingham, Alabama",IR,125776,192694,0080,2026-12-18,2026-12-28,https://www.usajobs.gov:443/job/897239500
 Supervisory Staff Accountant,Internal Revenue Service,"Beckley, West Virginia",IR,125776,163514,0510,2026-12-23,2026-12-31,https://www.usajobs.gov:443/job/897609400
 "Supervisory Tax Examining Tech - Seasonal 6-8 Months, Temp Prom/Detail NTE 1 YR, MBE up to 2 YRS",Internal Revenue Service,"Kansas City, Missouri",IR,69079,89797,0592,2026-12-18,2026-12-28,https://www.usajobs.gov:443/job/897317000
-Supervisory Tax Examining Technician,Internal Revenue Service,"Austin, Texas",IR,61722,82499,0592,2026-12-16,2026-12-23,https://www.usajobs.gov:443/job/896690900
-Supervisory Tax Examining Technician,Internal Revenue Service,"Covington, Kentucky",IR,70797,92032,0592,2026-12-14,2026-12-23,https://www.usajobs.gov:443/job/896355700
+"Supervisory Tax Examining Tech- Seasonal 6-8 Months, Temp Prom/Detail NTE 1 YR, MBE up to 2 YRS",Internal Revenue Service,"Memphis, Tennessee",IR,61722,80243,0592,2026-12-23,2027-01-08,https://www.usajobs.gov:443/job/897907700
 Tax Analyst,Internal Revenue Service,"Austin, Texas",GS,50460,82499,0501,2026-12-18,2026-12-28,https://www.usajobs.gov:443/job/897181700
-Tax Analyst,Internal Revenue Service,"Fresno, California",GS,61722,101126,0501,2026-12-17,2026-12-23,https://www.usajobs.gov:443/job/896930900
+Tax Analyst,Internal Revenue Service,"Fresno, California",GS,106437,172980,0501,2026-12-23,2027-01-08,https://www.usajobs.gov:443/job/897821500
 Tax Analyst - (Quality Analyst) (Limited Area of Consideration),Internal Revenue Service,"Covington, Kentucky",GS,50460,83582,0501,2026-12-21,2026-12-29,https://www.usajobs.gov:443/job/897316000
 "Tax Law Specialist(Reviewer) (Not To Exceed 1 yr, May Be Extended 1 yr, May Be Made Perm)",Internal Revenue Service,"Fresno, California",GS,125776,187093,0987,2026-12-18,2027-01-08,https://www.usajobs.gov:443/job/897304600
 Technical Advisor,Internal Revenue Service,"Holtsville, New York",GS,88005,114413,0301,2026-12-21,2027-01-08,https://www.usajobs.gov:443/job/897442100
-Technical Advisor,Internal Revenue Service,"Kansas City, Missouri",GS,74678,98671,0301,2026-12-23,2027-01-08,https://www.usajobs.gov:443/job/897558400
+Technical Advisor,Internal Revenue Service,"Kansas City, Missouri",GS,74678,98671,0301,2026-12-21,2027-01-08,https://www.usajobs.gov:443/job/897558400
 Translator (Bilingual-Spanish),Internal Revenue Service,"Fresno, California",GS,61722,133142,1040,2026-12-18,2026-12-28,https://www.usajobs.gov:443/job/897166900
 Special Agent in Charge (SAC),Office of Inspector General,"Washington, District of Columbia",GS,169279,197200,1811,2026-12-17,2026-12-30,https://www.usajobs.gov:443/job/896901700
 "Chief for IT Infrastructure and Operations, NB-2210-VIII",Office of the Comptroller of the Currency,"Washington, District of Columbia",NB,178045,323000,2210,2026-12-22,2026-12-31,https://www.usajobs.gov:443/job/897677000
@@ -95,16 +92,15 @@ Fleet Manager,Office of the Inspector General for Tax Administration,"Washington
 IT Project Manager (Governance),Office of the Inspector General for Tax Administration,"Fresno, California",GS,74678,163062,2210,2026-12-14,2026-12-28,https://www.usajobs.gov:443/job/896402300
 IT Project Manager (Governance),Office of the Inspector General for Tax Administration,"Fresno, California",GS,74678,163062,2210,2026-12-14,2026-12-28,https://www.usajobs.gov:443/job/896402600
 IT Project Manager (Governance),Office of the Inspector General for Tax Administration,"Fresno, California",GS,74678,163062,2210,2026-12-14,2026-12-28,https://www.usajobs.gov:443/job/896403100
-Information Technology Auditor,Office of the Inspector General for Tax Administration,"Salt Lake City, Utah",GS,106437,172980,2210,2026-12-10,2026-12-23,https://www.usajobs.gov:443/job/896050300
-Senior IT Data Warehouse Specialist,Office of the Inspector General for Tax Administration,"Fresno, California",GS,106437,163062,2210,2026-12-10,2026-12-23,https://www.usajobs.gov:443/job/895904700
 ATTORNEY-ADVISOR (GENERAL),"Treasury, Departmental Offices","Washington, District of Columbia",GS,102415,197200,0905,2026-11-04,2027-02-02,https://www.usajobs.gov:443/job/891437400
 Associate Director (Office of Sanctions Support & Operations),"Treasury, Departmental Offices","Washington, District of Columbia",ES,151661,228000,0301,2026-12-04,2027-01-03,https://www.usajobs.gov:443/job/895425900
 Deputy Assistant Secretary for Technology and Innovation,"Treasury, Departmental Offices","Washington, District of Columbia",ES,151661,228000,0301,2026-11-30,2026-12-29,https://www.usajobs.gov:443/job/894496300
+Deputy Director - CDFI Fund,"Treasury, Departmental Offices","Washington, District of Columbia",ES,151661,228000,0340,2026-12-24,2027-01-08,https://www.usajobs.gov:443/job/897854600
+Director of Operations,"Treasury, Departmental Offices","Washington, District of Columbia",GS,169279,197200,0341,2026-12-23,2026-12-31,https://www.usajobs.gov:443/job/897849300
 Intelligence Operations Specialist (Cyber Counterintelligence),"Treasury, Departmental Offices","Washington, District of Columbia",GS,70623,133142,0132,2026-12-15,2026-12-29,https://www.usajobs.gov:443/job/896686200
 Investment Security Policy Analyst,"Treasury, Departmental Offices","Washington, District of Columbia",GS,70623,111087,0301,2026-12-21,2027-01-22,https://www.usajobs.gov:443/job/897470500
 SI Software Engineer,"Treasury, Departmental Offices","Albuquerque, New Mexico",GS,106437,197200,2210,2026-11-16,2027-01-31,https://www.usajobs.gov:443/job/893002300
 Senior International Health Economist,"Treasury, Departmental Offices","Washington, District of Columbia",GS,143913,197200,0110,2026-12-16,2026-12-29,https://www.usajobs.gov:443/job/896743300
-Senior State and Local Finance and Municipal Bond Market Policy Advisor,"Treasury, Departmental Offices","Washington, District of Columbia",GS,143913,187093,0301,2026-12-17,2026-12-23,https://www.usajobs.gov:443/job/896987900
 Student Volunteer,"Treasury, Departmental Offices","Washington, District of Columbia",ZZ,0,0,0099,2026-12-18,2027-01-14,https://www.usajobs.gov:443/job/897143800
 Supervisory IT Systems and Technology Manager,"Treasury, Departmental Offices","Washington, District of Columbia",GS,169279,197200,2210,2026-12-22,2026-12-28,https://www.usajobs.gov:443/job/897635400
 Treasury Property & Fleet Management Specialist,"Treasury, Departmental Offices","Washington, District of Columbia",GS,102415,158322,1101,2026-12-14,2026-12-28,https://www.usajobs.gov:443/job/896409300
@@ -115,11 +111,11 @@ International Anti-Money Laundering Policy Advisor,"Treasury, Financial Crimes E
 International Financial Intelligence Analyst,"Treasury, Financial Crimes Enforcement Network","Vienna, Virginia",GS,85447,158322,0301,2026-12-23,2027-01-04,https://www.usajobs.gov:443/job/897732100
 Investigative Specialist (Global),"Treasury, Financial Crimes Enforcement Network","Washington, District of Columbia",GS,102415,187093,1801,2026-12-11,2026-12-28,https://www.usajobs.gov:443/job/896309100
 Policy Advisor,"Treasury, Financial Crimes Enforcement Network","Washington, District of Columbia",GS,121785,187093,0301,2026-10-22,2027-02-02,https://www.usajobs.gov:443/job/889663900
+Senior Data Analyst,"Treasury, Financial Crimes Enforcement Network","Vienna, Virginia",GS,143913,187093,0132,2026-12-23,2027-01-04,https://www.usajobs.gov:443/job/897806700
 Contract Specialist,U.S. Mint,"Washington, District of Columbia",GS,143913,187093,1102,2026-12-01,2027-01-04,https://www.usajobs.gov:443/job/894665400
 Die Manufacturer,U.S. Mint,"Philadelphia, Pennsylvania",WG,28.57,35.77,3414,2026-12-18,2027-01-04,https://www.usajobs.gov:443/job/897363700
 Die Manufacturer,U.S. Mint,"Philadelphia, Pennsylvania",WG,28.57,35.77,3414,2026-12-18,2027-01-04,https://www.usajobs.gov:443/job/897366000
 General Engineer,U.S. Mint,"Philadelphia, Pennsylvania",GS,44887,88421,0801,2026-12-18,2027-01-04,https://www.usajobs.gov:443/job/896863600
-INDUSTRIAL MANAGER (NUMISMATICS),U.S. Mint,"Denver, Colorado",GS,118675,154280,1101,2026-12-03,2026-12-23,https://www.usajobs.gov:443/job/895114600
 Management And Program Analyst (Business Operations Analyst ),U.S. Mint,"Washington, District of Columbia",GS,102415,133142,0343,2026-12-16,2027-01-05,https://www.usajobs.gov:443/job/896835100
 Production Maintenance Toolmaker,U.S. Mint,"Philadelphia, Pennsylvania",WG,35.17,41.02,3416,2026-12-10,2027-01-11,https://www.usajobs.gov:443/job/896061600
 Production Maintenance Toolmaker,U.S. Mint,"Philadelphia, Pennsylvania",WG,35.17,41.02,3416,2026-12-10,2027-01-11,https://www.usajobs.gov:443/job/896061800
