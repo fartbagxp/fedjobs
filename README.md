@@ -172,19 +172,19 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 ## Data Stats
 
-> Last updated: **2026-12-24**
+> Last updated: **2026-12-25**
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
 | Total unique job postings tracked | **22,009** |
-| Currently active positions        | **1,153**  |
+| Currently active positions        | **1,143**  |
 
 ### Active Positions by Job Series
 
 | Series | Name                        | Active Postings |
 | ------ | --------------------------- | --------------- |
-| 0854   | Computer Engineering (0854) | 38              |
-| 1550   | Computer Science (1550)     | 35              |
+| 0854   | Computer Engineering (0854) | 37              |
+| 1550   | Computer Science (1550)     | 34              |
 | 1560   | Data Science (1560)         | 15              |
 | 2210   | IT Management (2210)        | 250             |
 
@@ -193,11 +193,11 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 | Agency                             | Active Postings |
 | ---------------------------------- | --------------- |
 | Veterans Health Administration     | 241             |
-| Indian Health Service              | 216             |
-| Federal Aviation Administration    | 144             |
-| Internal Revenue Service           | 65              |
-| Department of State Headquarters   | 32              |
-| Air National Guard Units           | 24              |
+| Indian Health Service              | 215             |
+| Federal Aviation Administration    | 142             |
+| Internal Revenue Service           | 64              |
+| Department of State Headquarters   | 28              |
+| Air National Guard Units           | 25              |
 | Social Security Administration     | 20              |
 | U.S. Army Cyber Command            | 18              |
 | Office of Personnel Management     | 17              |
