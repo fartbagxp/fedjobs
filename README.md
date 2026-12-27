@@ -172,12 +172,12 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 ## Data Stats
 
-> Last updated: **2026-12-26**
+> Last updated: **2026-12-27**
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
 | Total unique job postings tracked | **22,031** |
-| Currently active positions        | **1,140**  |
+| Currently active positions        | **1,139**  |
 
 ### Active Positions by Job Series
 
@@ -194,7 +194,7 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 | ---------------------------------- | --------------- |
 | Veterans Health Administration     | 241             |
 | Indian Health Service              | 215             |
-| Federal Aviation Administration    | 143             |
+| Federal Aviation Administration    | 142             |
 | Internal Revenue Service           | 64              |
 | Department of State Headquarters   | 28              |
 | Air National Guard Units           | 24              |
