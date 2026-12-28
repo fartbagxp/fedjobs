@@ -172,12 +172,12 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 ## Data Stats
 
-> Last updated: **2026-12-27**
+> Last updated: **2026-12-28**
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
 | Total unique job postings tracked | **22,035** |
-| Currently active positions        | **1,139**  |
+| Currently active positions        | **1,145**  |
 
 ### Active Positions by Job Series
 
@@ -190,17 +190,17 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 ### Top Agencies (Active Postings)
 
-| Agency                             | Active Postings |
-| ---------------------------------- | --------------- |
-| Veterans Health Administration     | 241             |
-| Indian Health Service              | 215             |
-| Federal Aviation Administration    | 142             |
-| Internal Revenue Service           | 64              |
-| Department of State Headquarters   | 28              |
-| Air National Guard Units           | 24              |
-| Social Security Administration     | 20              |
-| U.S. Army Cyber Command            | 18              |
-| Office of Personnel Management     | 17              |
-| Defense Contract Management Agency | 14              |
+| Agency                           | Active Postings |
+| -------------------------------- | --------------- |
+| Veterans Health Administration   | 241             |
+| Indian Health Service            | 214             |
+| Federal Aviation Administration  | 143             |
+| Internal Revenue Service         | 66              |
+| Department of State Headquarters | 28              |
+| Air National Guard Units         | 24              |
+| Social Security Administration   | 20              |
+| U.S. Army Cyber Command          | 18              |
+| Office of Personnel Management   | 17              |
+| Army National Guard Units        | 14              |
 
 <!-- STATS_END -->
