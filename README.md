@@ -172,35 +172,35 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 ## Data Stats
 
-> Last updated: **2026-12-28**
+> Last updated: **2026-12-29**
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
 | Total unique job postings tracked | **22,054** |
-| Currently active positions        | **1,145**  |
+| Currently active positions        | **1,102**  |
 
 ### Active Positions by Job Series
 
 | Series | Name                        | Active Postings |
 | ------ | --------------------------- | --------------- |
-| 0854   | Computer Engineering (0854) | 37              |
-| 1550   | Computer Science (1550)     | 34              |
-| 1560   | Data Science (1560)         | 14              |
+| 0854   | Computer Engineering (0854) | 33              |
+| 1550   | Computer Science (1550)     | 29              |
+| 1560   | Data Science (1560)         | 13              |
 | 2210   | IT Management (2210)        | 250             |
 
 ### Top Agencies (Active Postings)
 
 | Agency                           | Active Postings |
 | -------------------------------- | --------------- |
-| Veterans Health Administration   | 241             |
+| Veterans Health Administration   | 242             |
 | Indian Health Service            | 214             |
-| Federal Aviation Administration  | 143             |
-| Internal Revenue Service         | 66              |
-| Department of State Headquarters | 28              |
-| Air National Guard Units         | 24              |
+| Federal Aviation Administration  | 129             |
+| Internal Revenue Service         | 58              |
+| Air National Guard Units         | 26              |
 | Social Security Administration   | 20              |
+| Department of State Headquarters | 19              |
 | U.S. Army Cyber Command          | 18              |
-| Office of Personnel Management   | 17              |
-| Army National Guard Units        | 14              |
+| Army National Guard Units        | 15              |
+| Office of Personnel Management   | 13              |
 
 <!-- STATS_END -->

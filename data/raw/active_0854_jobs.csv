@@ -2,12 +2,12 @@ Position Title,Agency,Location,Grade,Salary Min,Salary Max,Job Code,Opening Date
 COMPUTER ENGINEER,Air Force Civilian Career Training,"Albuquerque, New Mexico",GS,50460,76476,0854,2026-10-01,2027-09-30,https://www.usajobs.gov:443/job/887326500
 Computer Engnineer,Air Force Civilian Career Training,"Lackland AFB, Texas",GG,81901,129717,0854,2026-10-01,2027-09-30,https://www.usajobs.gov:443/job/887032700
 Engineer (Palace Acquire Intern),Air Force Civilian Career Training,"Maxwell AFB, Alabama",GS,50460,109678,0801,2026-10-01,2027-09-30,https://www.usajobs.gov:443/job/887072300
-Interdisciplinary,Defense Contract Management Agency,"Stratford, Connecticut",GS,125431,163062,0801,2026-12-17,2026-12-28,https://www.usajobs.gov:443/job/897099800
+Interdisciplinary Engineer,Defense Contract Management Agency,"Clearwater, Florida",GS,89508,116362,0801,2026-12-28,2027-01-11,https://www.usajobs.gov:443/job/897939200
 Interdisciplinary Engineer,Defense Contract Management Agency,"Littleton, Colorado",GS,115711,163062,0801,2026-12-22,2027-01-11,https://www.usajobs.gov:443/job/897719800
 Interdisciplinary Engineer,Defense Contract Management Agency,"Lynn, Massachusetts",GS,93231,131790,0801,2026-12-18,2027-01-11,https://www.usajobs.gov:443/job/897271200
-Interdisciplinary Engineer,Defense Contract Management Agency,"Pittsfield, Massachusetts",GS,92344,120050,0801,2026-12-18,2026-12-28,https://www.usajobs.gov:443/job/897252500
+Interdisciplinary Engineer,Defense Contract Management Agency,"Pittsfield, Massachusetts",GS,92344,120050,0801,2026-12-18,2027-01-04,https://www.usajobs.gov:443/job/897252500
+Interdisciplinary Engineer,Defense Contract Management Agency,"Plymouth, Minnesota",GS,97582,126859,0801,2026-12-28,2027-01-11,https://www.usajobs.gov:443/job/897997300
 Interdisciplinary Engineer,Defense Contract Management Agency,"Saco, Maine",GS,101375,131790,0801,2026-12-21,2027-01-04,https://www.usajobs.gov:443/job/897438000
-Interdisciplinary Engineer,Defense Contract Management Agency,"Stratford, Connecticut",GS,89508,137128,0801,2026-12-16,2026-12-28,https://www.usajobs.gov:443/job/896918700
 Interdisciplinary Engineer,Defense Contract Management Agency,"Sunnyvale, California",GS,111896,145468,0801,2026-12-22,2027-01-08,https://www.usajobs.gov:443/job/897741900
 Interdisciplinary Engineer,Defense Contract Management Agency,"Tukwila, Washington",GS,119630,155521,0801,2026-12-16,2027-01-04,https://www.usajobs.gov:443/job/896877500
 Interdisciplinary Engineer,Defense Contract Management Agency,"Waterton, Colorado",GS,99800,129742,0801,2026-12-16,2027-01-08,https://www.usajobs.gov:443/job/896884400
@@ -18,7 +18,6 @@ Engineering and Architecture Family,Department of the Air Force Headquarters,"Al
 INTERDISC-Computer Engineer/Electronics Engineer/Operations Research Analyst/Computer Scientist,Department of the Air Force Headquarters,"Fort Meade, Maryland",GG,132751,172578,0854,2026-12-23,2026-12-31,https://www.usajobs.gov:443/job/897779400
 "INTERDISCIPLINARY-COMPUTER SCIENTIST, MECHANICAL/COMPUTER/ELECTRONICS/AEROSPACE ENGINEER",Department of the Air Force Headquarters,"Wright-Patterson AFB, Ohio",GG,148275,192764,0830,2026-12-23,2026-12-31,https://www.usajobs.gov:443/job/897513000
 Public Notice for Computer Engineer (Direct Hire),Federal Aviation Administration,"Ada County, Idaho",FV,53528,173980,0854,2026-02-24,2027-02-23,https://www.usajobs.gov:443/job/858636600
-Interdisciplinary,Joint Activities,"Fort Meade, Maryland",AD,180000,246400,0854,2026-12-22,2026-12-28,https://www.usajobs.gov:443/job/897281400
 COMPUTER ENGINEER,Naval Air Systems Command,"Naval Air Station San Diego, California",GS,121585,158062,0854,2026-12-17,2027-02-12,https://www.usajobs.gov:443/job/896904100
 GENERAL ENGINEER / COMPUTER ENGINEER / ELECTRONICS ENGINEER /  COMPUTER SCIENTIST,Naval Air Systems Command,"Patuxent River, Maryland",DP,102415,158322,0801,2026-11-25,2027-11-24,https://www.usajobs.gov:443/job/894122600
 GENERAL ENGINEER/COMPUTER ENGINEER,Naval Air Systems Command,"Point Mugu, California",DP,104349,161313,0801,2026-12-17,2027-12-16,https://www.usajobs.gov:443/job/896966900
@@ -26,13 +25,10 @@ INTERDISCIPLINARY ENGINEER,Naval Air Systems Command,"Patuxent River, Maryland",
 INTERDISCIPLINARY ENGINEER/OPERATIONS RESEARCH ANALYST,Naval Air Systems Command,"Patuxent River, Maryland",DP,102415,158322,0801,2026-09-30,2027-03-31,https://www.usajobs.gov:443/job/886782200
 INTERDISCIPLINARY ENGINEER/SCIENTIST,Naval Air Systems Command,"Patuxent River, Maryland",DP,102415,158322,0854,2026-09-29,2027-03-29,https://www.usajobs.gov:443/job/886459500
 INTERDISCIPLINARY ENGINEER/SCIENTIST,Naval Air Systems Command,"Patuxent River, Maryland",DP,102415,158322,0850,2026-10-14,2027-04-14,https://www.usajobs.gov:443/job/888473900
-INTERDISCIPLINARY,Naval Intelligence Activity,"Dahlgren, Virginia",GG,148275,197200,0801,2026-12-11,2026-12-28,https://www.usajobs.gov:443/job/896362100
 ENGINEER/SCIENTIST,Naval Sea Systems Command,"Dahlgren, Virginia",ND,46610,158322,0854,2026-02-17,2027-02-15,https://www.usajobs.gov:443/job/857832800
 ENGINEER/SCIENTIST,Naval Sea Systems Command,"Dahlgren, Virginia",ND,41341,158322,0801,2026-12-04,2027-12-03,https://www.usajobs.gov:443/job/895356900
 ENGINEER/SCIENTIST,Naval Sea Systems Command,"Dahlgren, Virginia",ND,102415,158322,0801,2026-12-21,2027-02-19,https://www.usajobs.gov:443/job/897380000
 ENGINEER/SCIENTIST,Naval Sea Systems Command,"Dam Neck Naval Facility, Virginia Beach, Virginia",ND,90838,140426,0801,2026-12-08,2027-03-08,https://www.usajobs.gov:443/job/895624900
 MANAGER,Naval Sea Systems Command,"Naval Surface Warfare Center, Maryland",ND,143913,197200,0801,2026-12-16,2026-12-29,https://www.usajobs.gov:443/job/896721100
 SUPERVISORY ENGINEER OR SCIENTIST,Naval Sea Systems Command,"Naval Base Newport, Rhode Island",ND,101375,156715,0830,2026-09-17,2027-09-16,https://www.usajobs.gov:443/job/885071100
-Supervisory Interdisciplinary,U.S. Army Corps of Engineers,"Vicksburg, Mississippi",GS,106437,145483,0801,2026-12-08,2026-12-28,https://www.usajobs.gov:443/job/895751000
 GENERAL ENGINEER,U.S. Marine Corps,"Quantico, Virginia",NH,143913,197200,0801,2026-12-04,2027-01-04,https://www.usajobs.gov:443/job/895416900
-Computer Engineer,US Army Civilian Human Resources Agency,"Fort Huachuca, Arizona",GS,57331,118569,0854,2026-12-10,2026-12-28,https://www.usajobs.gov:443/job/895584600
