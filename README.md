@@ -176,7 +176,7 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
-| Total unique job postings tracked | **22,142** |
+| Total unique job postings tracked | **22,214** |
 | Currently active positions        | **1,109**  |
 
 ### Active Positions by Job Series
@@ -201,6 +201,6 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 | U.S. Army Cyber Command            | 19              |
 | Department of State Headquarters   | 17              |
 | Defense Contract Management Agency | 15              |
-| Army National Guard Units          | 14              |
+| Naval Air Systems Command          | 14              |
 
 <!-- STATS_END -->
