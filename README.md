@@ -172,20 +172,20 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 ## Data Stats
 
-> Last updated: **2026-12-30**
+> Last updated: **2026-12-31**
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
 | Total unique job postings tracked | **22,214** |
-| Currently active positions        | **1,109**  |
+| Currently active positions        | **1,084**  |
 
 ### Active Positions by Job Series
 
 | Series | Name                        | Active Postings |
 | ------ | --------------------------- | --------------- |
 | 0854   | Computer Engineering (0854) | 36              |
-| 1550   | Computer Science (1550)     | 29              |
-| 1560   | Data Science (1560)         | 12              |
+| 1550   | Computer Science (1550)     | 27              |
+| 1560   | Data Science (1560)         | 11              |
 | 2210   | IT Management (2210)        | 250             |
 
 ### Top Agencies (Active Postings)
@@ -193,14 +193,14 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 | Agency                             | Active Postings |
 | ---------------------------------- | --------------- |
 | Veterans Health Administration     | 248             |
-| Indian Health Service              | 218             |
-| Federal Aviation Administration    | 131             |
+| Indian Health Service              | 215             |
+| Federal Aviation Administration    | 119             |
 | Internal Revenue Service           | 58              |
-| Air National Guard Units           | 24              |
+| Air National Guard Units           | 25              |
 | Social Security Administration     | 20              |
-| U.S. Army Cyber Command            | 19              |
-| Department of State Headquarters   | 17              |
+| U.S. Army Cyber Command            | 20              |
+| Department of State Headquarters   | 16              |
 | Defense Contract Management Agency | 15              |
-| Naval Air Systems Command          | 14              |
+| Naval Air Systems Command          | 15              |
 
 <!-- STATS_END -->

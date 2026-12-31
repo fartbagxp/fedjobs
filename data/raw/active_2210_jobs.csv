@@ -1,8 +1,11 @@
 Position Title,Agency,Location,Grade,Salary Min,Salary Max,Job Code,Opening Date,Closing Date,Job URL
-Information Technology Specialist (Information Security),ARMY TRANSPORTATION,"Scott AFB, Illinois",GS,109137,141880,2210,2026-12-21,2026-12-30,https://www.usajobs.gov:443/job/897320300
+IT Specialist,Administrative Office of the U.S. Courts,"Washington, District of Columbia",AD,102415,191965,2210,2026-12-29,2027-01-12,https://www.usajobs.gov:443/job/898011300
+IT Specialist (Network Services),Administrative Office of the U.S. Courts,"Washington, District of Columbia",AD,102415,191965,2210,2026-12-23,2027-01-06,https://www.usajobs.gov:443/job/897841300
 Information Technology Program Manager (Product Owner),Administrative Office of the U.S. Courts,"Washington, District of Columbia",AD,102415,191965,2210,2026-12-17,2027-01-04,https://www.usajobs.gov:443/job/897179200
+IT SPECIALIST (OS),Air Education and Training Command,"Goodfellow AFB, Texas",GS,75278,97867,2210,2026-12-30,2027-01-11,https://www.usajobs.gov:443/job/898027900
 IT SPECIALIST,Air Force Civilian Career Training,"Albuquerque, New Mexico",GS,50460,113185,2210,2026-10-01,2027-09-30,https://www.usajobs.gov:443/job/888437200
 SUPERVISORY IT SPECIALIST (PLCYPLN/NETWORK),"Air Force Elements, U.S. Transportation Command","MacDill AFB, Florida",GS,125776,163514,2210,2026-12-14,2027-01-09,https://www.usajobs.gov:443/job/896552700
+INFORMATION TECHNOLOGY CYBER SECURITY SPECIALIST,Air Force Global Strike Command,"Ellsworth AFB, South Dakota",GS,89508,116362,2210,2026-12-29,2027-01-08,https://www.usajobs.gov:443/job/897972900
 INFORMATION TECHNOLOGY SPECIALIST (ENTARCH) - DIRECT HIRE AUTHORITY,Air Force Materiel Command,"Wright-Patterson AFB, Ohio",NH,130461,197200,2210,2026-09-01,2027-01-05,https://www.usajobs.gov:443/job/882956700
 INFORMATION TECHNOLOGY SPECIALIST NH-2210-03 - DIRECT HIRE AUTHORITY,Air Force Materiel Command,"Robins AFB, Georgia",NH,76463,118204,2210,2026-11-03,2027-03-03,https://www.usajobs.gov:443/job/891356200
 IT SPECIALIST (SYSANALYSIS)- DIRECT HIRE AUTHORITY,Air Force Materiel Command,"Edwards AFB, California",NH,89508,138370,2210,2026-12-15,2027-01-15,https://www.usajobs.gov:443/job/896495900
@@ -21,6 +24,7 @@ IT SPEC (INFOSEC),Air National Guard Units,"Lincoln, Nebraska",GS,57331,97867,22
 IT SPEC (INFOSEC/NETWORK) - TITLE 32,Air National Guard Units,"Hunter AFB, Georgia",GS,74678,97087,2210,2026-03-27,2026-12-31,https://www.usajobs.gov:443/job/862387500
 IT SPEC (NETWORK),Air National Guard Units,"Springfield, Ohio",GS,77460,100703,2210,2026-12-16,2027-01-15,https://www.usajobs.gov:443/job/896961200
 IT SPECIALIST (CUSTSPT),Air National Guard Units,"Kirtland AFB, New Mexico",GS,75489,98141,2210,2026-10-14,2027-01-31,https://www.usajobs.gov:443/job/888900900
+IT SPECIALIST (CUSTSPT),Air National Guard Units,"Middletown, Pennsylvania",GS,68545,99053,2210,2026-12-23,2027-01-20,https://www.usajobs.gov:443/job/897815800
 IT SPECIALIST (CUSTSPT) (TITLE 5),Air National Guard Units,"Scott AFB, Illinois",GS,76573,99550,2210,2026-12-18,2027-12-17,https://www.usajobs.gov:443/job/897050900
 IT SPECIALIST (ENTARCH) - TITLE 32,Air National Guard Units,"Robins AFB, Georgia",GS,74678,97087,2210,2026-10-30,2026-12-31,https://www.usajobs.gov:443/job/890449100
 IT SPECIALIST (NETWORK),Air National Guard Units,"Rickenbacker AFB, Ohio",GS,77926,101309,2210,2026-12-10,2027-01-09,https://www.usajobs.gov:443/job/896204700
@@ -28,21 +32,18 @@ IT SPECIALIST (PLCYPLN),Air National Guard Units,"Indiantown Gap, Pennsylvania",
 IT SPECIALIST (SYSADMIN),Air National Guard Units,"Meridian, Mississippi",GS,75278,97867,2210,2026-12-17,2027-01-07,https://www.usajobs.gov:443/job/897202800
 IT SPECIALIST (SYSADMIN),Air National Guard Units,"Salina, Kansas",GS,75278,97867,2210,2026-12-08,2027-01-08,https://www.usajobs.gov:443/job/895726000
 IT SPECIALIST (SYSADMIN) (Title 32-INDEF),Air National Guard Units,"Ellington AFB, Texas",GS,86123,111966,2210,2026-12-21,2027-01-04,https://www.usajobs.gov:443/job/884806100
-IT SPECIALIST (SYSADMIN/CUSTSPT) (TITLE 32),Air National Guard Units,"Nashville, Tennessee",GS,88120,114563,2210,2026-12-22,2027-01-11,https://www.usajobs.gov:443/job/897602200
+IT SPECIALIST (SYSADMIN/CUSTSPT) (TITLE 32),Air National Guard Units,"Nashville, Tennessee",GS,75278,97867,2210,2026-12-22,2027-01-11,https://www.usajobs.gov:443/job/897602200
 SUPERVISORY IT SPECIALIST (PLCYPLN) Title 32,Air National Guard Units,"Ellington AFB, Texas",GS,122749,159575,2210,2026-11-30,2027-11-29,https://www.usajobs.gov:443/job/894463600
 SUPV IT SPECIALIST (CUSTSPT/INFOSEC),Air National Guard Units,"South Burlington, Vermont",GS,91335,118738,2210,2026-12-03,2027-01-03,https://www.usajobs.gov:443/job/895177900
 SUPV IT SPECIALIST (ENTARCH),Air National Guard Units,"Otis ANG Base, Massachusetts",GS,101375,131790,2210,2026-12-18,2027-01-02,https://www.usajobs.gov:443/job/897276400
-SUPV IT SPECIALIST (PLCYPLN),Air National Guard Units,"Mansfield, Ohio",GS,111138,144481,2210,2026-11-30,2026-12-30,https://www.usajobs.gov:443/job/894577600
+SUPV IT SPECIALIST (NETWORK),Air National Guard Units,"Indiantown Gap, Pennsylvania",GS,91320,118718,2210,2026-12-23,2027-01-20,https://www.usajobs.gov:443/job/897816400
 SUPV ITSPEC (NETWORK),Air National Guard Units,"Spokane, Washington",GS,89974,116969,2210,2026-12-16,2027-02-08,https://www.usajobs.gov:443/job/896953900
 TITLE 32 IT SPECIALIST (CUSTSPT) (MI 110th Wing),Air National Guard Units,"Battle Creek, Michigan",GS,75728,97867,2210,2026-12-18,2027-01-07,https://www.usajobs.gov:443/job/897265900
 TITLE 32 IT SPECIALIST (NETWORK) (MI 110th Wing),Air National Guard Units,"Battle Creek, Michigan",GS,75278,97867,2210,2026-12-18,2027-01-07,https://www.usajobs.gov:443/job/897263900
 Information Technology Specialist (Enterprise Architecture),Animal and Plant Health Inspection Service,"Fort Collins, Colorado",GS,131342,182316,2210,2026-12-23,2026-12-31,https://www.usajobs.gov:443/job/897787600
-IT CYBERSECURITY SPECIALIST (INFOSEC),Army National Guard Units,"Indiantown Gap, Pennsylvania",GS,76190,99053,2210,2026-12-16,2026-12-30,https://www.usajobs.gov:443/job/896876000
 IT SPECIALIST (APPSW/INET),Army National Guard Units,"Camp Murray, Washington",GS,100602,130786,2210,2026-12-08,2027-01-07,https://www.usajobs.gov:443/job/895797500
-IT SPECIALIST (CUSTOMER SUPPORT) (TITLE 32),Army National Guard Units,"Camp Blanding, Florida",GS,68545,97867,2210,2026-12-17,2026-12-30,https://www.usajobs.gov:443/job/897123300
 IT SPECIALIST (CUSTOMER SUPPORT)(T32),Army National Guard Units,"Montgomery, Alabama",GS,68545,97867,2210,2026-12-09,2027-01-08,https://www.usajobs.gov:443/job/895869900
 IT SPECIALIST (CUSTSPT) (TITLE 32),Army National Guard Units,"Springfield, Illinois",GS,68545,97867,2210,2026-12-16,2027-12-15,https://www.usajobs.gov:443/job/896066500
-"IT SPECIALIST (INFOSEC) - Title 32, OBO",Army National Guard Units,"Madison, Wisconsin",GS,89508,116362,2210,2026-12-16,2026-12-30,https://www.usajobs.gov:443/job/896970800
 IT SPECIALIST (NETWORK) (TITLE 32),Army National Guard Units,"Nashville, Tennessee",GS,89508,116362,2210,2026-12-28,2027-01-10,https://www.usajobs.gov:443/job/897211100
 IT SPECIALIST (NETWORK) (TITLE 5),Army National Guard Units,"Nashville, Tennessee",GS,89508,116362,2210,2026-12-28,2027-01-10,https://www.usajobs.gov:443/job/897210200
 IT SPECIALIST (NETWORK/SYSADMIN),Army National Guard Units,"Augusta, Maine",GS,76279,97887,2210,2026-12-09,2027-01-04,https://www.usajobs.gov:443/job/895856400
@@ -51,6 +52,7 @@ SUPERVISORY IT CYBERSECURITY SPECIALIST(INFOSEC),Army National Guard Units,"Fort
 SUPERVISORY IT SPECIALIST (CUSTOMER SUPPORT),Army National Guard Units,"Lincoln, Nebraska",GS,89508,116362,2210,2026-12-21,2027-01-11,https://www.usajobs.gov:443/job/897543200
 SUPV IT SPECIALIST (PLCYPLN),Army National Guard Units,"Colchester, Vermont",GS,108610,141195,2210,2026-12-01,2026-12-31,https://www.usajobs.gov:443/job/894702500
 SUPV IT SPECIALIST (POLICY AND PLANNING),Army National Guard Units,"Colchester, Vermont",GS,108610,141195,2210,2026-12-01,2026-12-31,https://www.usajobs.gov:443/job/894703900
+TITLE 32 IT SPECIALIST (CUSTOMER SUPPORT) GS-2210-09/11,Army National Guard Units,"Charleston, West Virginia",GS,61722,97087,2210,2026-12-28,2027-01-28,https://www.usajobs.gov:443/job/898005500
 IT SPECIALIST (APPSW),Bureau of Naval Personnel,"Annapolis, Maryland",GS,85447,133142,2210,2026-12-18,2027-01-19,https://www.usajobs.gov:443/job/897112200
 IT SPECIALIST (INTERNET),Bureau of Naval Personnel,"Annapolis, Maryland",GS,102415,133142,2210,2026-06-16,2027-01-05,https://www.usajobs.gov:443/job/873110200
 IT SPECIALIST (SYSANALYSIS),Bureau of Naval Personnel,"Annapolis, Maryland",GS,102415,133142,2210,2026-12-17,2027-01-19,https://www.usajobs.gov:443/job/896976200
@@ -77,18 +79,19 @@ IT Specialist (Applications Software),Defense Contract Management Agency,"Rollin
 CHIEF ENGINEER,Defense Counterintelligence and Security Agency,"Hanover, Maryland",IP,186207,209600,2210,2026-12-11,2027-01-04,https://www.usajobs.gov:443/job/896370500
 IT TECHNICAL PROGRAM MANAGER,Defense Counterintelligence and Security Agency,"Hanover, Maryland",IP,186207,209600,2210,2026-12-11,2027-01-04,https://www.usajobs.gov:443/job/896343700
 Value Management Executive,Defense Counterintelligence and Security Agency,"Fort Meade, Maryland",IP,186207,209600,2210,2026-12-21,2027-01-11,https://www.usajobs.gov:443/job/897454500
-IT SPECIALIST (APPSW),Defense Finance and Accounting Service,"Indianapolis, Indiana",GS,90341,121502,2210,2026-12-15,2026-12-30,https://www.usajobs.gov:443/job/896604500
+IT CYBERSECURITY SPECIALIST (APPSW/INFOSEC),Defense Finance and Accounting Service,"Indianapolis, Indiana",GS,90341,121502,2210,2026-12-30,2027-01-13,https://www.usajobs.gov:443/job/897924700
 IT SPECIALIST (APPSW),Defense Finance and Accounting Service,"Indianapolis, Indiana",GS,90341,121502,2210,2026-12-17,2026-12-31,https://www.usajobs.gov:443/job/896909100
-LEAD IT CYBERSECURITY SPECIALIST (APPSW/INFOSEC),Defense Finance and Accounting Service,"Indianapolis, Indiana",GS,107428,144481,2210,2026-12-16,2026-12-30,https://www.usajobs.gov:443/job/896698100
 IT CYBERSECURITY SPECIALIST (CUSTSPT/INFOSEC),Defense Information Systems Agency,"Montgomery, Alabama",GG,57331,133142,2210,2026-10-20,2027-01-18,https://www.usajobs.gov:443/job/889218700
 IT Cybersecurity Specialist (SYSADMIN/INFOSEC),Defense Information Systems Agency,"Montgomery, Alabama",GG,121785,158322,2210,2026-11-06,2027-02-04,https://www.usajobs.gov:443/job/891909300
 IT Cybersecurity Specialist (SYSADMIN/INFOSEC),Defense Information Systems Agency,"Montgomery, Alabama",GG,89508,133142,2210,2026-11-06,2027-02-04,https://www.usajobs.gov:443/job/891919700
 IT PROJECT MANAGER (PLCYPLN),Defense Information Systems Agency,"Fort Meade, Maryland",GG,169279,197200,2210,2026-12-22,2026-12-31,https://www.usajobs.gov:443/job/897423900
 IT PROJECT MANAGER (PLCYPLN/INFOSEC),Defense Information Systems Agency,"Fort Meade, Maryland",GG,143913,187093,2210,2026-12-24,2026-12-31,https://www.usajobs.gov:443/job/897651400
 IT PROJECT MANAGER (SYSANALYSIS),Defense Information Systems Agency,"Fort Meade, Maryland",GG,121785,158322,2210,2026-12-23,2026-12-31,https://www.usajobs.gov:443/job/897593200
+LEAD IT CYBERSECURITY SPECIALIST (APPSW/INFOSEC),Defense Information Systems Agency,"Tinker AFB, Oklahoma",GG,106437,138370,2210,2026-12-29,2027-01-05,https://www.usajobs.gov:443/job/897992000
 SUPERVISORY IT SPECIALIST (PLCYPLN),Defense Information Systems Agency,"Joint Base Anacostia-Bolling, District of Columbia",GG,143913,187093,2210,2026-12-21,2026-12-31,https://www.usajobs.gov:443/job/897473600
 Supervisory IT Specialist (PLCYPLN),Defense Security Cooperation Agency,"Anchorage, Alaska",GS,120348,156455,2210,2026-12-18,2027-01-11,https://www.usajobs.gov:443/job/897382600
 IT SPECIALIST (DATAMGT/ENTARCH),Defense Threat Reduction Agency,"Fort Belvoir, Virginia",GS,121785,158322,2210,2026-12-17,2027-01-04,https://www.usajobs.gov:443/job/897065000
+Information Technology Specialist,Department of Energy Headquarters,"Washington, District of Columbia",GS,143913,187093,2210,2026-12-29,2027-01-07,https://www.usajobs.gov:443/job/898000400
 DevSecOps Engineer,Department of Homeland Security Headquarters,"Arlington, Virginia",GS,121785,187093,2210,2026-10-26,2027-04-25,https://www.usajobs.gov:443/job/891316200
 Emergency Management / Intelligence / Security / Communications Specialist,Department of Homeland Security Headquarters,"Phoenix, Arizona",GS,106437,197200,0080,2026-11-09,2027-05-08,https://www.usajobs.gov:443/job/892236000
 Penetration Testing Lead,Department of Homeland Security Headquarters,"Arlington, Virginia",GS,121785,187093,2210,2026-12-04,2027-06-03,https://www.usajobs.gov:443/job/895742700
@@ -98,17 +101,17 @@ Senior Security Engineer,Department of Homeland Security Headquarters,"Washingto
 Threat Hunt Lead,Department of Homeland Security Headquarters,"Arlington, Virginia",GS,121785,187093,2210,2026-12-04,2027-06-03,https://www.usajobs.gov:443/job/895745200
 Foreign Service Diplomatic Technology Officer (FP 2885),Department of State Headquarters,"Fort Lauderdale, Florida",FP,66810,121080,2210,2026-10-01,2027-03-31,https://www.usajobs.gov:443/job/887136000
 INFORMATION TECHNOLOGY SPECIALIST (PLCYPLN/ENTARCH),Department of the Air Force Headquarters,"Langley AFB, Virginia",GG,148275,192764,2210,2026-12-15,2026-12-31,https://www.usajobs.gov:443/job/896568900
-IT Cybersecurity Specialist,Department of the Air Force Headquarters,"Eielson AFB, Alaska",GS,52727,164301,2210,2026-11-19,2027-11-18,https://www.usajobs.gov:443/job/893346100
 Information Technology,Department of the Air Force Headquarters,"Albuquerque, New Mexico",NH,22584,164301,2210,2026-03-30,2027-03-29,https://www.usajobs.gov:443/job/863124000
 Executive Director Infrastructure Operations,Deputy Assistant Secretary for Information and Technology,"Washington, District of Columbia",ES,151661,228000,2210,2026-12-21,2027-01-07,https://www.usajobs.gov:443/job/897442500
+Supervisory IT Specialist (PLCYPLN) Area Manager,Deputy Assistant Secretary for Information and Technology,"Pittsburgh, Pennsylvania",GS,130042,169060,2210,2026-12-28,2027-01-01,https://www.usajobs.gov:443/job/897938800
 Information Technology Specialist (SYSANALYSIS/APPSW),Economic Research Service,"Kansas City, Missouri",GS,108173,140627,2210,2026-12-28,2027-01-11,https://www.usajobs.gov:443/job/897810600
 IT Specialist (CUSTSPT),Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys,"Washington, District of Columbia",GS,48719,63335,2210,2026-12-17,2027-01-05,https://www.usajobs.gov:443/job/896873800
 IT Project Manager,Export-Import Bank of the United States,"Washington, District of Columbia",GS,143913,187093,2210,2026-12-28,2027-01-11,https://www.usajobs.gov:443/job/897631600
 "Principal Software Engineer, Digital Transformation",Federal Acquisition Service,"Washington, District of Columbia",GS,143913,187093,2210,2026-12-16,2026-12-31,https://www.usajobs.gov:443/job/896951400
 Supervisory Information Technology Specialist,Federal Emergency Management Agency,"Round Hill, Virginia",GS,143913,187093,2210,2026-12-21,2026-12-31,https://www.usajobs.gov:443/job/897528800
-IT Cybersecurity Specialist (Recent Grad),Federal Energy Regulatory Commission,"District of Columbia, District of Columbia",GS,57736,91815,2210,2026-12-17,2026-12-30,https://www.usajobs.gov:443/job/897006000
 Senior IT Specialist,Federal Energy Regulatory Commission,"Washington, District of Columbia",SL,150160,216500,2210,2026-12-17,2026-12-31,https://www.usajobs.gov:443/job/896992400
 IT Program Manager,Federal Law Enforcement Training Centers,"Glynco, Georgia",GS,106437,138370,2210,2026-12-07,2027-01-04,https://www.usajobs.gov:443/job/895406800
+AI Program Coordinator,House of Representatives,"Washington, District of Columbia",HS,84271,92783,2210,2026-12-28,2027-01-13,https://www.usajobs.gov:443/job/897947500
 Engineering Team Lead (Technical Projects),House of Representatives,"Washington, District of Columbia",HS,157291,163349,2210,2026-12-11,2027-01-05,https://www.usajobs.gov:443/job/896404700
 Senior Network Communications Specialist,House of Representatives,"Washington, District of Columbia",HS,122345,122345,2210,2026-12-15,2027-01-05,https://www.usajobs.gov:443/job/896721000
 Senior Systems Engineer (UEM),House of Representatives,"Washington, District of Columbia",HS,122345,132143,2210,2026-12-22,2027-01-08,https://www.usajobs.gov:443/job/897758200
@@ -124,15 +127,11 @@ SUPERVISORY IT SPECIALIST,Immediate Office of the Chief of Naval Operations,"Cam
 IT Specialist (Cybersecurity Analyst),Indian Health Service,"Browning, Montana",GS,75278,116362,2210,2026-12-18,2027-01-19,https://www.usajobs.gov:443/job/897306200
 IT Specialist (System Administrator),Indian Health Service,"Fort Hall, Idaho",GS,66505,104610,2210,2026-12-22,2026-12-31,https://www.usajobs.gov:443/job/897751300
 IT Specialist 6 month Register-Direct Hire,Internal Revenue Service,"Anchorage, Alaska",GS,106437,197200,2210,2026-08-31,2027-03-01,https://www.usajobs.gov:443/job/882910800
+Information Technology Cybersecurity Specialist,Joint Activities,"Fort Meade, Maryland",GS,126384,164301,2210,2026-12-28,2027-01-11,https://www.usajobs.gov:443/job/897936000
 Information Technology Specialist (INFOSEC),Library of Congress,"Washington, District of Columbia",GS,143913,187093,2210,2026-12-17,2026-12-31,https://www.usajobs.gov:443/job/896893000
 Selective Placement Program (Noncompetitive Appointments for Applicants with Disabilities),Library of Congress,"Washington, District of Columbia",GS,30249,37835,1210,2026-11-30,2027-11-30,https://www.usajobs.gov:443/job/894605000
 IT SPECIALIST (PLCYPLN/INFOSEC),Military Treatment Facilities under DHA,"Hill AFB, Utah",GS,106437,138370,2210,2026-12-22,2027-01-06,https://www.usajobs.gov:443/job/897266200
 IT Specialist (SYSADMIN/INFOSEC),Military Treatment Facilities under DHA,"Fort Bragg, North Carolina",GS,75278,97867,2210,2026-12-22,2027-01-04,https://www.usajobs.gov:443/job/897656200
-Information Technology Specialist (Customer Support/System Administration),Military Treatment Facilities under DHA,"Altus AFB, Oklahoma",GS,61722,80243,2210,2026-12-23,2026-12-30,https://www.usajobs.gov:443/job/897540600
-Information Technology Specialist (Data Management),National Agricultural Statistics Service,"Olivette, Missouri",GS,109137,141880,2210,2026-12-15,2026-12-30,https://www.usajobs.gov:443/job/896679400
-Information Technology Specialist (Data Management),National Agricultural Statistics Service,"Olivette, Missouri",GS,109137,141880,2210,2026-12-15,2026-12-30,https://www.usajobs.gov:443/job/896681300
-Supervisory Information Technology Specialist,National Agricultural Statistics Service,"Olivette, Missouri",GS,128967,167663,2210,2026-12-22,2026-12-30,https://www.usajobs.gov:443/job/897662200
-"Director, IT Portfolio Management and Acquisition Governance",National Geospatial-Intelligence Agency,"Springfield, Virginia",IE,151661,209600,2210,2026-12-14,2026-12-30,https://www.usajobs.gov:443/job/896650300
 Chief Information Security Officer,National Institutes of Health,"Bethesda, Maryland",ES,151661,228000,2210,2026-12-18,2027-01-11,https://www.usajobs.gov:443/job/897077600
 "Director, NIH Business Systems",National Institutes of Health,"Bethesda, Maryland",ES,151661,228000,2210,2026-12-18,2027-01-11,https://www.usajobs.gov:443/job/896981100
 IT CYBERSECURITY SPECIALIST (INFOSEC),Naval Air Systems Command,"Naval Air Station Jacksonville, Florida",DS,89508,140426,2210,2026-02-11,2027-02-10,https://www.usajobs.gov:443/job/857151400
@@ -148,27 +147,26 @@ Direct Hire Public Notice - Information Technology Specialist (Info Sec/Cybersec
 Senior IT Specialist,Nuclear Regulatory Commission,"King of Prussia, Pennsylvania",GG,136736,180178,2210,2026-12-22,2027-01-04,https://www.usajobs.gov:443/job/897635900
 Senior IT Specialist (Infosec),Nuclear Regulatory Commission,"Rockville, Maryland",GG,169279,197200,2210,2026-12-21,2027-01-04,https://www.usajobs.gov:443/job/897463100
 Sr. IT Specialist (ServiceNow Technical Lead),Nuclear Regulatory Commission,"Rockville, Maryland",GG,169279,197200,2210,2026-12-15,2026-12-31,https://www.usajobs.gov:443/job/896657100
+Lead Human Resources Information Systems Testing Specialist,Office of Chief of Space Operations,"San Antonio, Texas",NH,127624,195157,2210,2026-12-23,2027-01-04,https://www.usajobs.gov:443/job/897865500
 "Supervisory IT Specialist (Assistant Director, CITAD)",Office of Inspector General,"Washington, District of Columbia",GS,145052,188573,2210,2026-12-18,2027-01-04,https://www.usajobs.gov:443/job/897072800
 Supervisory IT Specialist (Data Management Branch Chief),Office of Intelligence and Analysis,"Bethesda, Maryland",GS,169279,197200,2210,2026-12-28,2027-01-04,https://www.usajobs.gov:443/job/897634300
 IT Specialist,Office of Justice Programs,"Washington, District of Columbia",GS,169279,197200,2210,2026-12-21,2027-01-05,https://www.usajobs.gov:443/job/897187700
 IT Specialist,Office of Justice Programs,"Washington, District of Columbia",GS,169279,197200,2210,2026-12-21,2027-01-05,https://www.usajobs.gov:443/job/897188500
 IT Cybersecurity Specialist (Tech Force),Office of Personnel Management,"Washington, District of Columbia",GS,125776,197200,2210,2026-12-09,2027-01-11,https://www.usajobs.gov:443/job/895914700
 IT Software Engineer (Tech Force Dec 26),Office of Personnel Management,"Washington, District of Columbia",GS,125776,197200,2210,2026-12-21,2027-01-08,https://www.usajobs.gov:443/job/897343300
+IT Spec (APPSW/CUSTSPT),Office of Personnel Management,"Washington, District of Columbia",GS,92543,133142,2210,2026-12-23,2027-01-11,https://www.usajobs.gov:443/job/897837200
 Supervisory IT Specialist,Office of Personnel Management,"Washington, District of Columbia",GS,125776,169060,2210,2026-12-11,2026-12-31,https://www.usajobs.gov:443/job/896454400
 "Chief for IT Infrastructure and Operations, NB-2210-VIII",Office of the Comptroller of the Currency,"Washington, District of Columbia",NB,178045,323000,2210,2026-12-22,2026-12-31,https://www.usajobs.gov:443/job/897677000
 "Chief for IT Infrastructure and Operations, NB-2210-VIII",Office of the Comptroller of the Currency,"Washington, District of Columbia",NB,178045,323000,2210,2026-12-22,2026-12-31,https://www.usajobs.gov:443/job/897678100
 IT Cybersecurity Specialist (INFOSEC),"Offices, Boards and Divisions","Washington, District of Columbia",GS,102415,133142,2210,2026-12-18,2026-12-31,https://www.usajobs.gov:443/job/897252300
 IT Specialist (CUSTSPT/SYSADMIN),"Offices, Boards and Divisions","Washington, District of Columbia",GS,102415,133142,2210,2026-12-18,2026-12-31,https://www.usajobs.gov:443/job/897252000
-Information Technology Specialist (Applications),"Offices, Boards and Divisions","Washington, District of Columbia",GS,143913,187093,2210,2026-12-16,2026-12-30,https://www.usajobs.gov:443/job/896935400
 "Director, Business Product Delivery Office",Patent and Trademark Office,"Alexandria, Virginia",ES,198491,220000,2210,2026-12-22,2027-01-11,https://www.usajobs.gov:443/job/897602300
-Information Technology Specialist (INET),Patent and Trademark Office,"Alexandria, Virginia",GS,121785,187093,2210,2026-12-23,2026-12-30,https://www.usajobs.gov:443/job/897794100
 IT PROGRAM MANAGER (POLICY AND PLANNING),Personnel Readiness Management Agency,"Seaside, California",GS,121785,172980,2210,2026-05-06,2027-04-30,https://www.usajobs.gov:443/job/868121200
 IT SPECIALIST (POLICY AND PLANNING),Personnel Readiness Management Agency,"Seaside, California",GS,121785,197200,2210,2026-06-11,2027-04-30,https://www.usajobs.gov:443/job/872648800
 IT Specialist (PLCYPLN),Personnel Readiness Management Agency,"Seaside, California",GS,121785,172980,2210,2026-05-06,2027-04-30,https://www.usajobs.gov:443/job/868120100
 SUPV IT SPEC (PLCYPLN),Personnel Readiness Management Agency,"Alexandria, Virginia",GS,169279,197200,2210,2026-12-21,2027-01-01,https://www.usajobs.gov:443/job/897546900
 IT CYBERSECURITY SPECIALIST (PLCYPLN),Secretary of the Navy Offices (SECNAV),"Pentagon, Arlington, Virginia",GS,143913,187093,2210,2026-12-23,2027-01-05,https://www.usajobs.gov:443/job/897796200
 IT CYBERSECURITY SPECIALIST (PLCYPLN),Secretary of the Navy Offices (SECNAV),"Pentagon, Arlington, Virginia",GS,85447,133142,2210,2026-12-23,2027-06-23,https://www.usajobs.gov:443/job/897806400
-Strategic IT Planner,Securities and Exchange Commission,"Washington, District of Columbia",SK,77325,158507,2210,2026-12-22,2027-01-07,https://www.usajobs.gov:443/job/897626200
 IT Branch Manager-Security Operations #177,Senate,"Washington, District of Columbia",AD,156563,204402,2210,2026-12-22,2027-01-05,https://www.usajobs.gov:443/job/897781800
 Supervisory IT Specialist (Director of Capital Solutions Architecture and Engineering),Small Business Administration,"Washington, District of Columbia",GS,169279,197200,2210,2026-12-21,2027-01-08,https://www.usajobs.gov:443/job/897573200
 Supervisory IT Specialist (Director of Capital Solutions Architecture and Engineering),Small Business Administration,"Washington, District of Columbia",GS,169279,197200,2210,2026-12-21,2027-01-08,https://www.usajobs.gov:443/job/897573300
@@ -207,7 +205,6 @@ Senior AI Software Engineer,Technology Transformation Service,"San Francisco, Ca
 SI Software Engineer,"Treasury, Departmental Offices","Albuquerque, New Mexico",GS,106437,197200,2210,2026-11-16,2027-01-31,https://www.usajobs.gov:443/job/893002300
 INFORMATION TECHNOLOGY SPECIALIST (INFOSEC/NETWORK),"U.S. Air Forces, Europe","Lakenheath, United Kingdom",GS,74640,97037,2210,2026-12-17,2027-01-04,https://www.usajobs.gov:443/job/896883600
 IT Specialist (Customer Support),U.S. Army Central,"Amman, Jordan",GS,74640,97037,2210,2026-12-21,2027-01-04,https://www.usajobs.gov:443/job/897421200
-IT PROGRAM MANAGER,U.S. Army Corps of Engineers,"Anchorage, Alaska",GS,120348,156455,2210,2026-12-23,2026-12-30,https://www.usajobs.gov:443/job/897713900
 IT SPECIALIST (APPLICATIONS SOFTWARE),U.S. Army Cyber Command,"Fort Eustis, Virginia",GG,112420,153646,2210,2026-12-21,2027-01-04,https://www.usajobs.gov:443/job/896938000
 IT Specialist (Network),U.S. Army Cyber Command,"Fort Huachuca, Arizona",GG,91205,124649,2210,2026-12-10,2027-01-04,https://www.usajobs.gov:443/job/896009200
 Information Technology Cybersecurity Specialist (Policy and Planning),U.S. Army Cyber Command,"Fort Gordon, Georgia",GG,103225,141078,2210,2026-12-15,2027-01-18,https://www.usajobs.gov:443/job/896389600
@@ -217,15 +214,16 @@ Information Technology Specialist (Network Services),U.S. Army Cyber Command,"Fo
 Information Technology Specialist (Network Services/Systems Analysis/Customer Support),U.S. Army Cyber Command,"Vicenza, Italy",GG,76463,104502,2210,2026-12-21,2027-01-04,https://www.usajobs.gov:443/job/897443400
 Information Technology Specialist (POLICY AND PLANNING),U.S. Army Cyber Command,"Fort Shafter, Hawaii",GG,101091,131422,2210,2026-12-18,2027-01-04,https://www.usajobs.gov:443/job/897042700
 Information Technology Specialist (Policy & Planning),U.S. Army Cyber Command,"Fort Shafter, Hawaii",GG,111119,151865,2210,2026-12-18,2026-12-31,https://www.usajobs.gov:443/job/897184300
+Information Technology Specialist (System Analysis/OS),U.S. Army Cyber Command,"Fort Carson, Colorado",GG,76650,104762,2210,2026-12-28,2027-01-11,https://www.usajobs.gov:443/job/898047200
 Information Technology Specialist (Systems Administration),U.S. Army Cyber Command,"PYEONGTAEK, South Korea",GG,74640,97037,2210,2026-12-21,2027-01-04,https://www.usajobs.gov:443/job/897435600
 Information Technology Specialist (Systems Administration/ Data Management),U.S. Army Cyber Command,"Camp Humphreys, South Korea",GG,102415,139970,2210,2026-12-22,2027-01-07,https://www.usajobs.gov:443/job/897591700
 Information Technology Specialist (Systems Analysis),U.S. Army Cyber Command,"Okinawa Island, Japan",GG,85447,116785,2210,2026-11-20,2027-01-05,https://www.usajobs.gov:443/job/893716100
 SUPERVISORY IT SPECIALIST (INFOSEC),U.S. Army Cyber Command,"Fort Carson, Colorado",GG,106246,149306,2210,2026-12-24,2027-01-06,https://www.usajobs.gov:443/job/897760200
-Supervisory IT Specialist (PLCYPLN/SYSANALYSIS),U.S. Army Cyber Command,"Fort Carson, Colorado",GG,109246,149306,2210,2026-12-11,2026-12-30,https://www.usajobs.gov:443/job/895929900
 Supervisory Information Technology Cybersecurity Specialist (Policy and Planning),U.S. Army Cyber Command,"Fort Gordon, Georgia",GG,115475,157818,2210,2026-12-15,2027-01-08,https://www.usajobs.gov:443/job/896342400
 Supervisory Information Technology Specialist (Network Services),U.S. Army Cyber Command,"PYEONGTAEK, South Korea",GG,90925,124266,2210,2026-12-07,2027-01-05,https://www.usajobs.gov:443/job/895536700
 Supervisory Information Technology Specialist (Network Services),U.S. Army Cyber Command,"Schofield Barracks, Hawaii",GG,101091,131422,2210,2026-10-23,2027-01-13,https://www.usajobs.gov:443/job/890064700
 Supervisory Information Technology Specialist (Policy and Planning),U.S. Army Cyber Command,"Fort Shafter, Hawaii",GG,111119,151865,2210,2026-12-18,2027-01-04,https://www.usajobs.gov:443/job/897046900
+Supervisory Information Technology Specialist(Policy and Planning/Security),U.S. Army Cyber Command,"Wiesbaden, Germany",GG,150424,197200,2210,2026-12-30,2027-01-13,https://www.usajobs.gov:443/job/897862000
 Information Technology Specialist (Command's Chief Data and Artificial Intelligence Officer),U.S. Army Element SHAPE,"SHAPE, Belgium",GS,107446,139684,2210,2026-12-18,2027-01-03,https://www.usajobs.gov:443/job/897238600
 Supervisory Information Technology (Information Security),U.S. Army Intelligence and Security Command,"Fort Belvoir, Virginia",GG,177286,197200,2210,2026-12-24,2027-01-04,https://www.usajobs.gov:443/job/897766600
 IT Specialist (Network Services),U.S. Army Sustainment Command,"McAlester, Oklahoma",GS,89508,116362,2210,2026-12-17,2026-12-31,https://www.usajobs.gov:443/job/896764500
@@ -240,12 +238,14 @@ Senior IT Specialist (Web Development),U.S. Courts,"Brooklyn, New York",CL,70392
 Systems Administrator / IT Security Officer,U.S. Courts,"Brooklyn, New York",CL,84358,137165,2210,2026-08-17,2027-08-16,https://www.usajobs.gov:443/job/882702100
 Systems Administrator/ IT Security Officer,U.S. Courts,"Brooklyn, New York",CL,84358,137165,2210,2026-12-21,2027-12-20,https://www.usajobs.gov:443/job/897557000
 IT Specialist (SYSADMIN/INFOSEC) Direct Hire,U.S. International Trade Commission,"Washington, District of Columbia",GS,85447,111087,2210,2026-12-21,2027-01-08,https://www.usajobs.gov:443/job/897528900
+INFORMATION TECHNOLOGY SPECIALIST (INFOSEC/NETWORK),U.S. Marine Corps,"Quantico, Virginia",GS,102415,133142,2210,2026-12-23,2027-01-04,https://www.usajobs.gov:443/job/897916100
 Security Control Assessor - Representative (SCA-R),U.S. Marine Corps,"Quantico, Virginia",NF,135000,155000,2210,2026-12-16,2027-01-03,https://www.usajobs.gov:443/job/896991300
 Supervisory Information System Security Manager (ISSM),U.S. Marine Corps,"Quantico, Virginia",NF,105000,125000,2210,2026-12-22,2027-01-12,https://www.usajobs.gov:443/job/897698200
 UX Engineer,U.S. Marine Corps,"Quantico, Virginia",NF,105000,120000,2210,2026-12-16,2027-01-13,https://www.usajobs.gov:443/job/896988900
 INFORMATION TECHNOLOGY SPECIALIST (SYSADMIN/CUSTSPT),U.S. Pacific Fleet,"Pearl Harbor, Hawaii",GS,83935,109122,2210,2026-12-22,2026-12-31,https://www.usajobs.gov:443/job/897410500
 SUPERVISORY IT SPECIALIST,U.S. Pacific Fleet,"Pearl Harbor, Hawaii",GS,154454,197200,2210,2026-12-23,2027-01-05,https://www.usajobs.gov:443/job/897740600
-Information Technology Specialist (Policy and Planning),United States Army Installation Management Command,"Carlisle Barracks, Pennsylvania",GS,91320,118718,2210,2026-12-17,2026-12-30,https://www.usajobs.gov:443/job/896846500
+IT Specialist (Policy and Planning),United States Army Installation Management Command,"Joint Base Lewis-McChord, Washington",GS,100602,130786,2210,2026-12-28,2027-01-06,https://www.usajobs.gov:443/job/897839200
 INFORMATION TECHNOLOGY SPECIALIST (SYSTEMS ANALYSIS),United States Fleet Forces Command,"Suffolk, Virginia",GS,108019,140426,2210,2026-12-23,2027-01-04,https://www.usajobs.gov:443/job/897532100
+IT SPECIALIST,United States Fleet Forces Command,"Kings Bay, Georgia",GS,89508,116362,2210,2026-12-28,2027-01-04,https://www.usajobs.gov:443/job/897832600
 SUPERVISORY IT SPECIALIST (INFOSEC/PLCYPLN),United States Fleet Forces Command,"Wahiawa, Hawaii",GG,134308,183560,2210,2026-12-09,2027-01-04,https://www.usajobs.gov:443/job/895686500
 Information Technology Specialist (SYSANALYSIS/APPSW),Western Area Power Administration,"Phoenix, Arizona",GS,106437,154280,2210,2026-12-18,2027-01-07,https://www.usajobs.gov:443/job/897320000
