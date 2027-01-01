@@ -172,35 +172,35 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 ## Data Stats
 
-> Last updated: **2026-12-31**
+> Last updated: **2027-01-01**
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
 | Total unique job postings tracked | **22,263** |
-| Currently active positions        | **1,084**  |
+| Currently active positions        | **986**    |
 
 ### Active Positions by Job Series
 
 | Series | Name                        | Active Postings |
 | ------ | --------------------------- | --------------- |
-| 0854   | Computer Engineering (0854) | 36              |
-| 1550   | Computer Science (1550)     | 27              |
+| 0854   | Computer Engineering (0854) | 34              |
+| 1550   | Computer Science (1550)     | 25              |
 | 1560   | Data Science (1560)         | 11              |
 | 2210   | IT Management (2210)        | 250             |
 
 ### Top Agencies (Active Postings)
 
-| Agency                             | Active Postings |
-| ---------------------------------- | --------------- |
-| Veterans Health Administration     | 248             |
-| Indian Health Service              | 215             |
-| Federal Aviation Administration    | 119             |
-| Internal Revenue Service           | 58              |
-| Air National Guard Units           | 25              |
-| Social Security Administration     | 20              |
-| U.S. Army Cyber Command            | 20              |
-| Department of State Headquarters   | 16              |
-| Defense Contract Management Agency | 15              |
-| Naval Air Systems Command          | 15              |
+| Agency                                   | Active Postings |
+| ---------------------------------------- | --------------- |
+| Veterans Health Administration           | 250             |
+| Indian Health Service                    | 135             |
+| Federal Aviation Administration          | 106             |
+| Internal Revenue Service                 | 62              |
+| Air National Guard Units                 | 22              |
+| Social Security Administration           | 19              |
+| U.S. Army Cyber Command                  | 18              |
+| Centers for Medicare & Medicaid Services | 17              |
+| Defense Contract Management Agency       | 15              |
+| Naval Air Systems Command                | 15              |
 
 <!-- STATS_END -->
