@@ -172,7 +172,7 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 
 ## Data Stats
 
-> Last updated: **2027-01-01**
+> Last updated: **2027-01-02**
 
 | Metric                            | Count      |
 | --------------------------------- | ---------- |
@@ -193,8 +193,8 @@ This tool uses the [USAJOBS API](https://developer.usajobs.gov/tutorials/search-
 | Agency                                   | Active Postings |
 | ---------------------------------------- | --------------- |
 | Veterans Health Administration           | 250             |
-| Indian Health Service                    | 135             |
-| Federal Aviation Administration          | 106             |
+| Indian Health Service                    | 133             |
+| Federal Aviation Administration          | 108             |
 | Internal Revenue Service                 | 62              |
 | Air National Guard Units                 | 22              |
 | Social Security Administration           | 19              |
